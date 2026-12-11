@@ -5,33 +5,30 @@ A minimal, frontend-only web application that builds genuine wallpaper ZIP archi
 ## Features
 
 - Runs completely client-side in the browser with no backend.
-- Organizes real images from `sample-images/` into 5 visual categories across 15 nested folder levels (ported from `create_wallpaper_zip.py`).
-- Includes your custom secret message as `secret_message.txt` inside the deepest folder (`05_minimal_bright/.../archive/secret_message.txt`).
-- Bounded archive sizes (1–100 MB, capped to available images) using uncompressed `STORE` entries so archives stay 1:1 with no concealed oversized payloads.
+- Minimal single-input UI: choose a target ZIP size (1–100 MB) and download immediately.
+- Organizes real images from `sample-images/` into 5 visual categories across 15 nested folder levels.
+- Writes `LAST_FOLDER.txt` with the requested archive size inside `05_minimal_bright/.../archive/LAST_FOLDER.txt`.
+- Bounded archive sizes using uncompressed `STORE` entries so archives stay 1:1 with no concealed oversized payloads.
 
 ## Project Structure
 
 - `index.html`, `styles.css`, `app.js` — ZipBoomer web app
 - `images-manifest.json` — static index of filenames and byte sizes in `sample-images/`
 - `sample-images/` — source wallpaper images
-- `create_wallpaper_zip.py` — preserved original Python CLI script
-- `.nojekyll` — disables Jekyll processing for fast static serving on GitHub Pages
+- `run_zipboomer.bat` — one-click local launcher for Windows
+- `create_wallpaper_zip.py` & `requirements.txt` — preserved Python CLI script and isolated `.venv` dependency
+- `.github/workflows/deploy-pages.yml` & `.nojekyll` — automated GitHub Pages deployment
 
 ## Run Locally
 
 Because browsers restrict `fetch()` on `file://` URLs, serve the folder over local HTTP:
 
-```bash
-npx serve .
-```
-
-Or with Python:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` (or the port printed by `serve`).
+- **Windows:** double-click `run_zipboomer.bat` (or run `.\run_zipboomer.bat`).
+- **Cross-platform:**
+  ```bash
+  python -m http.server 8000
+  ```
+  Then open `http://127.0.0.1:8000`.
 
 ## Deploy to GitHub Pages (GitHub Actions)
 

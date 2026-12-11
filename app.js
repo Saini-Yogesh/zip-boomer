@@ -6,10 +6,8 @@
   const BYTES_PER_MB = 1024 * 1024;
   const MIN_SIZE_MB = 1;
   const MAX_SIZE_MB = 100;
-  const MAX_MESSAGE_LENGTH = 2000;
   const DEPTH = 15;
   const FETCH_CONCURRENCY = 6;
-  const DEFAULT_SECRET_MESSAGE = "This is the last folder.\n";
 
   // 5 fixed wallpaper categories, each 15 folders deep (ported from create_wallpaper_zip.py).
   const CATEGORY_SPECS = [
@@ -72,7 +70,6 @@
 
   const form = document.getElementById("zip-form");
   const sizeInput = document.getElementById("zip-size");
-  const messageInput = document.getElementById("secret-message");
   const generateBtn = document.getElementById("generate-btn");
   const btnLabel = generateBtn.querySelector(".btn-label");
   const statusEl = document.getElementById("status");
@@ -90,7 +87,6 @@
     generateBtn.disabled = isBusy;
     generateBtn.classList.toggle("is-loading", isBusy);
     sizeInput.disabled = isBusy;
-    messageInput.disabled = isBusy;
     btnLabel.textContent = labelText;
   }
 
@@ -134,9 +130,9 @@
    * Select unique images from the manifest so the resulting STORE ZIP matches
    * the requested size closely without exceeding the bounded target or padding.
    */
-  function selectImagesForTargetSize(manifestImages, targetBytes, messageBytes) {
+  function selectImagesForTargetSize(manifestImages, targetBytes, noteBytes) {
     const folderCount = CATEGORY_SPECS.length * DEPTH;
-    const baseZipOverhead = folderCount * 100 + 200 + messageBytes;
+    const baseZipOverhead = folderCount * 100 + 200 + noteBytes;
     const perFileOverhead = 120;
     const budget = Math.max(0, targetBytes - baseZipOverhead);
 
@@ -283,7 +279,9 @@
       while (nextIndex < selectedImages.length) {
         const currentIndex = nextIndex++;
         const item = selectedImages[currentIndex];
-        const response = await fetch(`${IMAGES_BASE_URL}${encodeURIComponent(item.name)}`);
+        const response = await fetch(`${IMAGES_BASE_URL}${encodeURIComponent(item.name)}`, {
+          cache: "force-cache",
+        });
         if (!response.ok) {
           throw new Error(`Failed to fetch ${item.name} (HTTP ${response.status}).`);
         }
@@ -316,7 +314,7 @@
     document.body.appendChild(link);
     link.click();
     link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
   }
 
   async function handleGenerate(event) {
@@ -335,11 +333,11 @@
       return;
     }
 
-    const rawMessage = messageInput.value.slice(0, MAX_MESSAGE_LENGTH);
-    const secretText = rawMessage.trim().length > 0
-      ? (rawMessage.endsWith("\n") ? rawMessage : `${rawMessage}\n`)
-      : DEFAULT_SECRET_MESSAGE;
-    const messageBytes = new TextEncoder().encode(secretText).length;
+    const safeSizeLabel = Number.isInteger(requestedMb)
+      ? String(requestedMb)
+      : requestedMb.toFixed(1).replace(/\.0$/, "");
+    const folderNote = `Requested ZIP size: ${safeSizeLabel} MB\nThis is the last folder.\n`;
+    const noteBytes = new TextEncoder().encode(folderNote).length;
 
     setBusy(true, "Preparing...");
     setStatus("Loading image catalog...");
@@ -354,7 +352,7 @@
       }
 
       const targetBytes = Math.round(requestedMb * BYTES_PER_MB);
-      const selectedImages = selectImagesForTargetSize(manifest.images, targetBytes, messageBytes);
+      const selectedImages = selectImagesForTargetSize(manifest.images, targetBytes, noteBytes);
 
       setBusy(true, "Fetching images...");
       setStatus(`Loading & categorizing 0 / ${selectedImages.length} images...`);
@@ -384,7 +382,7 @@
 
         if (spec.key === "minimal_bright") {
           const deepestFolder = nestedFolders[nestedFolders.length - 1];
-          zip.file(`${deepestFolder}/secret_message.txt`, secretText, {
+          zip.file(`${deepestFolder}/LAST_FOLDER.txt`, folderNote, {
             compression: "STORE",
           });
         }
@@ -404,9 +402,6 @@
         }
       );
 
-      const safeSizeLabel = Number.isInteger(requestedMb)
-        ? String(requestedMb)
-        : requestedMb.toFixed(1).replace(/\.0$/, "");
       const filename = `zipboomer-${safeSizeLabel}mb.zip`;
 
       triggerDownload(blob, filename);
