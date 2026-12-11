@@ -1,0 +1,13 @@
+# Generated archives & staging
+*.zip
+_site/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
