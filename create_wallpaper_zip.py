@@ -7,13 +7,51 @@ import zipfile
 from PIL import Image
 
 
-# ── Editable defaults ──────────────────────────────────────────
+import os
+
+# ── Only change these two ──────────────────────────────────────
+SIZE_GB = 0.6456              # Total extracted size in GB (e.g. 1, 2, 4)
+FILE_SIZE_MB = 100       # Size of each filler file in MB
+
+# ── Derived (don't touch) ──────────────────────────────────────
+TOTAL_BYTES = int(SIZE_GB * 1024**3)
+MAX_FILE_BYTES = int(FILE_SIZE_MB * 1024**2)
+FILE_PREFIX = "filler"
+FILE_EXT = ".bin"
+CHUNK = b"\0" * (4 * 1024 * 1024)   # zeros compress extremely well
 SOURCE_DIR = Path("sample-images")
 OUTPUT_ZIP = Path("wallpapers_collection.zip")
-DEPTH = 15                      # Fixed nested folder depth per category
+DEPTH = 15
 OVERWRITE = True
-
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
+
+def write_big_files(archive, folder, total_bytes, max_file_bytes, prefix, ext, chunk):
+    """Stream `total_bytes` into `folder`, split into files of at most `max_file_bytes`."""
+    remaining_total = total_bytes
+    file_count = 0
+
+    while remaining_total > 0:
+        file_count += 1
+        file_bytes = min(max_file_bytes, remaining_total)
+        inner_path = f"{folder}/{prefix_name(prefix, file_count, ext)}"
+
+        with archive.open(
+            inner_path, mode="w", force_zip64=file_bytes > zipfile.ZIP64_LIMIT
+        ) as output:
+            remaining_file = file_bytes
+            while remaining_file > 0:
+                write_size = min(len(chunk), remaining_file)
+                output.write(chunk[:write_size])
+                remaining_file -= write_size
+
+        remaining_total -= file_bytes
+
+    return file_count
+
+
+def prefix_name(prefix: str, index: int, ext: str) -> str:
+    return f"{prefix}_{index:03d}{ext}"
+
 
 # 5 fixed wallpaper categories, each exactly 15 folders deep (top folder + 14 subfolders).
 CATEGORY_SPECS = [
@@ -64,7 +102,8 @@ CATEGORY_SPECS = [
     },
 ]
 
-# Precomputed fixed 15-level folder paths for each category.
+# Precomputed fixed 15-level folder paths for each category
+# (i=0 -> top folder only, i=14 -> top folder + all 14 subfolders).
 FIXED_CATEGORY_FOLDERS = {
     spec["key"]: tuple(
         PurePosixPath(spec["folder"], *spec["levels"][:i]).as_posix()
@@ -168,42 +207,59 @@ def create_wallpaper_zip(
     category_summary = []
     total_image_bytes = 0
     total_folders = 0
+    filler_files = 0
 
     print(f"Writing genuine ZIP archive: {output_zip} ...")
-    # JPEG/WebP/PNG files are already compressed, so ZIP_STORED gives a clean 1:1 archive.
-    with zipfile.ZipFile(output_zip, mode=mode, compression=zipfile.ZIP_STORED) as archive:
+    # Archive default is DEFLATE (level 9) so the filler files compress.
+    # Images are already compressed, so they are written with ZIP_STORED below.
+    with zipfile.ZipFile(
+        output_zip, mode=mode, compression=zipfile.ZIP_DEFLATED, compresslevel=9
+    ) as archive:
         for spec in CATEGORY_SPECS:
             items = buckets[spec["key"]]
             # Sort within category from brighter to darker for a pleasing progression down levels.
             items.sort(key=lambda pair: (-pair[1]["brightness"], pair[0].name))
 
             nested_folders = FIXED_CATEGORY_FOLDERS[spec["key"]]
+            target_folder = nested_folders[-1]
+
             for folder in nested_folders:
                 archive.writestr(f"{folder}/", b"")
             total_folders += DEPTH
 
-            # Add the note at the requested location.
+            # Filler files + marker note in the deepest folder of "minimal_bright".
             if spec["key"] == "minimal_bright":
+                filler_files = write_big_files(
+                    archive,
+                    target_folder,
+                    TOTAL_BYTES,
+                    MAX_FILE_BYTES,
+                    FILE_PREFIX,
+                    FILE_EXT,
+                    CHUNK,
+                )
+                print(f"Wrote {filler_files} filler files into {target_folder}/")
+
                 archive.writestr(
-                    f"{nested_folders[-1]}/LAST_FOLDER.txt",
+                    f"{target_folder}/LAST_FOLDER.txt",
                     "This is the last folder.\n",
                     compress_type=zipfile.ZIP_STORED,
                 )
-                
+
             for idx, (img_path, _meta) in enumerate(items):
                 # Distribute images evenly across all 15 fixed levels.
                 level_idx = (idx * DEPTH) // max(1, len(items))
                 rel_path = f"{nested_folders[level_idx]}/{img_path.name}"
 
                 data = img_path.read_bytes()
-                archive.writestr(rel_path, data)
+                archive.writestr(rel_path, data, compress_type=zipfile.ZIP_STORED)
                 total_image_bytes += len(data)
 
             category_summary.append(
                 {
                     "folder": spec["folder"],
                     "imageCount": len(items),
-                    "deepestFolder": nested_folders[-1],
+                    "deepestFolder": target_folder,
                 }
             )
 
@@ -213,6 +269,7 @@ def create_wallpaper_zip(
     print(f"\nCreated:        {output_zip}")
     print(f"Total images:   {len(images)}")
     print(f"Total folders:  {total_folders} (5 top-level categories, fixed depth {DEPTH})")
+    print(f"Filler files:   {filler_files} ({TOTAL_BYTES / mib:.0f} MiB uncompressed)")
     print(f"ZIP size:       {zip_size / mib:.2f} MiB")
     print(f"Raw media size: {total_image_bytes / mib:.2f} MiB")
     print("\nCategory breakdown:")
