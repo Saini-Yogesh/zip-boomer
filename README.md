@@ -7,8 +7,8 @@ A minimal, dark-themed, frontend-only web app that builds nested wallpaper ZIP a
 ## Highlights
 
 - **100% Client-Side** — Runs locally in the browser or directly on GitHub Pages.
-- **Precomputed Image Catalog** — `images-manifest.json` stores sizes, categories, and brightness for all 612 wallpapers in `sample-images/`, skipping client-side JPEG decoding.
-- **Structured Archive Layout** — Organizes wallpapers across 5 visual categories and 15 nested folder levels (`01_mobile_portrait` through `05_minimal_bright`).
+- **Precomputed Image Catalog** — `images-manifest.json` stores sizes, categories, and brightness for all 100 wallpapers in `sample-images/`, skipping client-side JPEG decoding.
+- **Structured Archive Layout** — Organizes wallpapers across 5 visual categories and 10 nested folder levels (`01_mobile_portrait` through `05_minimal_bright`).
 - **Live Progress & Timer** — Shows real-time fetch/packaging progress with an elapsed timer and uses `cache: "no-store"` so image data isn't kept in browser cache.
 
 ## Run Locally
@@ -47,7 +47,7 @@ python create_wallpaper_zip.py
 | --- | --- |
 | `index.html`, `styles.css`, `app.js` | ZipBoomer frontend app |
 | `images-manifest.json` | Precomputed catalog for `sample-images/` |
-| `sample-images/` | 612 source wallpapers |
+| `sample-images/` | 100 source wallpapers |
 | `run_zipboomer.bat` | One-click Windows local server launcher |
 | `create_wallpaper_zip.py`, `requirements.txt` | Preserved Python CLI script and Pillow dependency |
 | `.github/workflows/deploy-pages.yml`, `.nojekyll` | GitHub Pages Actions deployment |

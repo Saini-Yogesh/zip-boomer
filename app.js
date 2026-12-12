@@ -6,7 +6,7 @@
   const BYTES_PER_MB = 1024 * 1024;
   const BYTES_PER_GB = 1024 * 1024 * 1024;
   const MIN_SIZE_GB = 0.2;       // no upper limit
-  const DEPTH = 15;
+  const DEPTH = 10;
   const FETCH_CONCURRENCY = 12;
 
   // Filler files pad the archive up to the requested extracted size without
@@ -18,15 +18,14 @@
   const FILLER_PREFIX = "filler";
   const FILLER_EXT = ".bin";
 
-  // 5 fixed wallpaper categories, each 15 folders deep (ported from create_wallpaper_zip.py).
+  // 5 fixed wallpaper categories, each 10 folders deep (ported from create_wallpaper_zip.py).
   const CATEGORY_SPECS = [
     {
       key: "mobile_portrait",
       folder: "01_mobile_portrait",
       levels: [
         "vertical", "phone", "lockscreen", "tall", "framed",
-        "stories", "minimal", "studio", "editorial", "curated",
-        "series_a", "series_b", "pack_01", "archive",
+        "stories", "minimal", "studio", "archive",
       ],
     },
     {
@@ -34,8 +33,7 @@
       folder: "02_dark_moody",
       levels: [
         "low_key", "night", "shadows", "cinema", "noir",
-        "dusk", "slate", "velvet", "twilight", "deep",
-        "obsidian", "charcoal", "afterdark", "archive",
+        "dusk", "slate", "velvet", "archive",
       ],
     },
     {
@@ -43,8 +41,7 @@
       folder: "03_nature_cool",
       levels: [
         "outdoors", "foliage", "sky", "ocean", "forest",
-        "valley", "meadow", "breeze", "glacier", "lagoon",
-        "alpine", "horizon", "coastal", "archive",
+        "valley", "meadow", "breeze", "archive",
       ],
     },
     {
@@ -52,8 +49,7 @@
       folder: "04_warm_vibrant",
       levels: [
         "golden", "sunset", "amber", "autumn", "glow",
-        "radiant", "vivid", "terracotta", "coral", "sunlit",
-        "warmth", "ember", "horizon", "archive",
+        "radiant", "vivid", "terracotta", "archive",
       ],
     },
     {
@@ -61,13 +57,12 @@
       folder: "05_minimal_bright",
       levels: [
         "clean", "light", "airy", "soft", "neutral",
-        "pastel", "daylight", "studio", "calm", "classic",
-        "crisp", "pure", "balanced", "archive",
+        "pastel", "daylight", "studio", "archive",
       ],
     },
   ];
 
-  // Precompute fixed 15-level folder paths per category.
+  // Precompute fixed 10-level folder paths per category.
   const FIXED_CATEGORY_FOLDERS = Object.fromEntries(
     CATEGORY_SPECS.map((spec) => [
       spec.key,

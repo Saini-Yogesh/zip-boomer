@@ -21,7 +21,7 @@ FILE_EXT = ".bin"
 CHUNK = b"\0" * (4 * 1024 * 1024)   # zeros compress extremely well
 SOURCE_DIR = Path("sample-images")
 OUTPUT_ZIP = Path("wallpapers_collection.zip")
-DEPTH = 15
+DEPTH = 10
 OVERWRITE = True
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
@@ -53,15 +53,14 @@ def prefix_name(prefix: str, index: int, ext: str) -> str:
     return f"{prefix}_{index:03d}{ext}"
 
 
-# 5 fixed wallpaper categories, each exactly 15 folders deep (top folder + 14 subfolders).
+# 5 fixed wallpaper categories, each exactly 10 folders deep (top folder + 9 subfolders).
 CATEGORY_SPECS = [
     {
         "key": "mobile_portrait",
         "folder": "01_mobile_portrait",
         "levels": (
             "vertical", "phone", "lockscreen", "tall", "framed",
-            "stories", "minimal", "studio", "editorial", "curated",
-            "series_a", "series_b", "pack_01", "archive",
+            "stories", "minimal", "studio", "archive",
         ),
     },
     {
@@ -69,8 +68,7 @@ CATEGORY_SPECS = [
         "folder": "02_dark_moody",
         "levels": (
             "low_key", "night", "shadows", "cinema", "noir",
-            "dusk", "slate", "velvet", "twilight", "deep",
-            "obsidian", "charcoal", "afterdark", "archive",
+            "dusk", "slate", "velvet", "archive",
         ),
     },
     {
@@ -78,8 +76,7 @@ CATEGORY_SPECS = [
         "folder": "03_nature_cool",
         "levels": (
             "outdoors", "foliage", "sky", "ocean", "forest",
-            "valley", "meadow", "breeze", "glacier", "lagoon",
-            "alpine", "horizon", "coastal", "archive",
+            "valley", "meadow", "breeze", "archive",
         ),
     },
     {
@@ -87,8 +84,7 @@ CATEGORY_SPECS = [
         "folder": "04_warm_vibrant",
         "levels": (
             "golden", "sunset", "amber", "autumn", "glow",
-            "radiant", "vivid", "terracotta", "coral", "sunlit",
-            "warmth", "ember", "horizon", "archive",
+            "radiant", "vivid", "terracotta", "archive",
         ),
     },
     {
@@ -96,14 +92,13 @@ CATEGORY_SPECS = [
         "folder": "05_minimal_bright",
         "levels": (
             "clean", "light", "airy", "soft", "neutral",
-            "pastel", "daylight", "studio", "calm", "classic",
-            "crisp", "pure", "balanced", "archive",
+            "pastel", "daylight", "studio", "archive",
         ),
     },
 ]
 
-# Precomputed fixed 15-level folder paths for each category
-# (i=0 -> top folder only, i=14 -> top folder + all 14 subfolders).
+# Precomputed fixed 10-level folder paths for each category
+# (i=0 -> top folder only, i=9 -> top folder + all 9 subfolders).
 FIXED_CATEGORY_FOLDERS = {
     spec["key"]: tuple(
         PurePosixPath(spec["folder"], *spec["levels"][:i]).as_posix()
@@ -247,7 +242,7 @@ def create_wallpaper_zip(
                 )
 
             for idx, (img_path, _meta) in enumerate(items):
-                # Distribute images evenly across all 15 fixed levels.
+                # Distribute images evenly across all 10 fixed levels.
                 level_idx = (idx * DEPTH) // max(1, len(items))
                 rel_path = f"{nested_folders[level_idx]}/{img_path.name}"
 
@@ -282,7 +277,7 @@ def create_wallpaper_zip(
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Categorize wallpapers into 5 nested folders (fixed depth 15) inside a genuine ZIP."
+        description="Categorize wallpapers into 5 nested folders (fixed depth 10) inside a genuine ZIP."
     )
     parser.add_argument(
         "--source",
