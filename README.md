@@ -1,48 +1,51 @@
 # ZipBoomer
 
-A minimal, frontend-only web application that builds genuine wallpaper ZIP archives directly in the browser using HTML, CSS, vanilla JavaScript, and [JSZip](https://stuk.github.io/jszip/).
+A minimal, dark-themed, frontend-only web app that builds nested wallpaper ZIP archives directly in the browser using vanilla JavaScript and [JSZip](https://stuk.github.io/jszip/) — no backend required.
 
-## Features
+## Highlights
 
-- Runs completely client-side in the browser with no backend.
-- Minimal single-input UI: choose a target ZIP size (1–100 MB) and download immediately.
-- Organizes real images from `sample-images/` into 5 visual categories across 15 nested folder levels.
-- Writes `LAST_FOLDER.txt` with the requested archive size inside `05_minimal_bright/.../archive/LAST_FOLDER.txt`.
-- Bounded archive sizes using uncompressed `STORE` entries so archives stay 1:1 with no concealed oversized payloads.
-
-## Project Structure
-
-- `index.html`, `styles.css`, `app.js` — ZipBoomer web app
-- `images-manifest.json` — static index of filenames and byte sizes in `sample-images/`
-- `sample-images/` — source wallpaper images
-- `run_zipboomer.bat` — one-click local launcher for Windows
-- `create_wallpaper_zip.py` & `requirements.txt` — preserved Python CLI script and isolated `.venv` dependency
-- `.github/workflows/deploy-pages.yml` & `.nojekyll` — automated GitHub Pages deployment
+- **100% Client-Side** — Runs locally in the browser or directly on GitHub Pages.
+- **Precomputed Image Catalog** — `images-manifest.json` stores sizes, categories, and brightness for all 612 wallpapers in `sample-images/`, skipping client-side JPEG decoding.
+- **Structured Archive Layout** — Organizes wallpapers across 5 visual categories and 15 nested folder levels (`01_mobile_portrait` through `05_minimal_bright`).
+- **Live Progress & Timer** — Shows real-time fetch/packaging progress with an elapsed timer and uses `cache: "no-store"` so image data isn't kept in browser cache.
 
 ## Run Locally
 
-Because browsers restrict `fetch()` on `file://` URLs, serve the folder over local HTTP:
+Because browsers block `fetch()` over `file://`, serve the project over local HTTP:
 
-- **Windows:** double-click `run_zipboomer.bat` (or run `.\run_zipboomer.bat`).
-- **Cross-platform:**
+- **Windows:** double-click `run_zipboomer.bat` (opens `http://127.0.0.1:8000` automatically).
+- **Any OS:**
   ```bash
   python -m http.server 8000
   ```
   Then open `http://127.0.0.1:8000`.
 
-## Deploy to GitHub Pages (GitHub Actions)
+## Python CLI (Optional)
 
-This repo includes `.github/workflows/deploy-pages.yml`, which deploys directly from `main` without needing a separate `gh-pages` branch.
+The original script is preserved in `create_wallpaper_zip.py` with an isolated dependency list in `requirements.txt`:
 
-1. Push the project to GitHub on the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Add ZipBoomer frontend web app"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-2. On GitHub, open **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. Every push to `main` (or manual run from the **Actions** tab) will automatically deploy ZipBoomer to `https://<your-username>.github.io/<your-repo>/`.
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python create_wallpaper_zip.py
+```
+
+## Deploy to GitHub Pages
+
+`.github/workflows/deploy-pages.yml` deploys directly from `main` without a separate `gh-pages` branch:
+
+1. Push to `main`.
+2. Go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+3. Every push to `main` automatically publishes the site.
+
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html`, `styles.css`, `app.js` | ZipBoomer frontend app |
+| `images-manifest.json` | Precomputed catalog for `sample-images/` |
+| `sample-images/` | 612 source wallpapers |
+| `run_zipboomer.bat` | One-click Windows local server launcher |
+| `create_wallpaper_zip.py`, `requirements.txt` | Preserved Python CLI script and Pillow dependency |
+| `.github/workflows/deploy-pages.yml`, `.nojekyll` | GitHub Pages Actions deployment |
