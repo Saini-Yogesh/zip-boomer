@@ -45,7 +45,7 @@ python create_wallpaper_zip.py
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `styles.css`, `app.js` | ZipBoomer frontend app |
+| `index.html`, `app.js` | ZipBoomer frontend app (with inlined critical CSS) |
 | `images-manifest.json` | Precomputed catalog for `sample-images/` |
 | `sample-images/` | 100 source wallpapers |
 | `run_zipboomer.bat` | One-click Windows local server launcher |
