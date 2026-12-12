@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /zip-boomer/sample-images/
+
+Sitemap: https://saini-yogesh.github.io/zip-boomer/sitemap.xml

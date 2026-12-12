@@ -1,0 +1,10 @@
+{
+  "name": "ZipBoomer",
+  "short_name": "ZipBoomer",
+  "description": "Minimal, dark-themed browser wallpaper ZIP archive generator powered by JSZip.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b"
+}

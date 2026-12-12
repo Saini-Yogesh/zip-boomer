@@ -2,6 +2,8 @@
 
 A minimal, dark-themed, frontend-only web app that builds nested wallpaper ZIP archives directly in the browser using vanilla JavaScript and [JSZip](https://stuk.github.io/jszip/) — no backend required.
 
+**Live Demo:** https://saini-yogesh.github.io/zip-boomer/
+
 ## Highlights
 
 - **100% Client-Side** — Runs locally in the browser or directly on GitHub Pages.
