@@ -4,2451 +4,3675 @@
   "images": [
     {
       "name": "image_001.jpg",
-      "size": 406646
+      "size": 406646,
+      "category": "warm_vibrant",
+      "brightness": 0.637
     },
     {
       "name": "image_002.jpg",
-      "size": 420944
+      "size": 420944,
+      "category": "nature_cool",
+      "brightness": 0.489
     },
     {
       "name": "image_003.jpg",
-      "size": 432277
+      "size": 432277,
+      "category": "nature_cool",
+      "brightness": 0.877
     },
     {
       "name": "image_004.jpg",
-      "size": 459157
+      "size": 459157,
+      "category": "nature_cool",
+      "brightness": 0.669
     },
     {
       "name": "image_005.jpg",
-      "size": 144724
+      "size": 144724,
+      "category": "dark_moody",
+      "brightness": 0.344
     },
     {
       "name": "image_006.jpg",
-      "size": 230831
+      "size": 230831,
+      "category": "nature_cool",
+      "brightness": 0.443
     },
     {
       "name": "image_007.jpg",
-      "size": 412530
+      "size": 412530,
+      "category": "warm_vibrant",
+      "brightness": 0.625
     },
     {
       "name": "image_008.jpg",
-      "size": 171692
+      "size": 171692,
+      "category": "nature_cool",
+      "brightness": 0.364
     },
     {
       "name": "image_009.jpg",
-      "size": 314063
+      "size": 314063,
+      "category": "warm_vibrant",
+      "brightness": 0.84
     },
     {
       "name": "image_010.jpg",
-      "size": 148890
+      "size": 148890,
+      "category": "warm_vibrant",
+      "brightness": 0.862
     },
     {
       "name": "image_011.jpg",
-      "size": 131950
+      "size": 131950,
+      "category": "nature_cool",
+      "brightness": 0.602
     },
     {
       "name": "image_012.jpg",
-      "size": 248241
+      "size": 248241,
+      "category": "warm_vibrant",
+      "brightness": 0.857
     },
     {
       "name": "image_013.jpg",
-      "size": 383972
+      "size": 383972,
+      "category": "warm_vibrant",
+      "brightness": 0.644
     },
     {
       "name": "image_014.jpg",
-      "size": 324543
+      "size": 324543,
+      "category": "warm_vibrant",
+      "brightness": 0.492
     },
     {
       "name": "image_015.jpg",
-      "size": 429544
+      "size": 429544,
+      "category": "warm_vibrant",
+      "brightness": 0.522
     },
     {
       "name": "image_016.jpg",
-      "size": 657496
+      "size": 657496,
+      "category": "dark_moody",
+      "brightness": 0.282
     },
     {
       "name": "image_017.jpg",
-      "size": 354290
+      "size": 354290,
+      "category": "mobile_portrait",
+      "brightness": 0.317
     },
     {
       "name": "image_018.jpg",
-      "size": 382336
+      "size": 382336,
+      "category": "nature_cool",
+      "brightness": 0.408
     },
     {
       "name": "image_019.jpg",
-      "size": 173612
+      "size": 173612,
+      "category": "mobile_portrait",
+      "brightness": 0.343
     },
     {
       "name": "image_020.jpg",
-      "size": 196526
+      "size": 196526,
+      "category": "minimal_bright",
+      "brightness": 0.504
     },
     {
       "name": "image_021.jpg",
-      "size": 382683
+      "size": 382683,
+      "category": "warm_vibrant",
+      "brightness": 0.852
     },
     {
       "name": "image_022.jpg",
-      "size": 255884
+      "size": 255884,
+      "category": "warm_vibrant",
+      "brightness": 0.431
     },
     {
       "name": "image_023.jpg",
-      "size": 174638
+      "size": 174638,
+      "category": "nature_cool",
+      "brightness": 0.549
     },
     {
       "name": "image_024.jpg",
-      "size": 172141
+      "size": 172141,
+      "category": "minimal_bright",
+      "brightness": 0.707
     },
     {
       "name": "image_025.jpg",
-      "size": 149408
+      "size": 149408,
+      "category": "dark_moody",
+      "brightness": 0.22
     },
     {
       "name": "image_026.jpg",
-      "size": 143934
+      "size": 143934,
+      "category": "nature_cool",
+      "brightness": 0.586
     },
     {
       "name": "image_027.jpg",
-      "size": 378668
+      "size": 378668,
+      "category": "warm_vibrant",
+      "brightness": 0.858
     },
     {
       "name": "image_028.jpg",
-      "size": 376398
+      "size": 376398,
+      "category": "warm_vibrant",
+      "brightness": 0.524
     },
     {
       "name": "image_029.jpg",
-      "size": 391539
+      "size": 391539,
+      "category": "warm_vibrant",
+      "brightness": 0.607
     },
     {
       "name": "image_030.jpg",
-      "size": 418151
+      "size": 418151,
+      "category": "warm_vibrant",
+      "brightness": 0.487
     },
     {
       "name": "image_031.jpg",
-      "size": 491859
+      "size": 491859,
+      "category": "warm_vibrant",
+      "brightness": 0.6
     },
     {
       "name": "image_032.jpg",
-      "size": 518039
+      "size": 518039,
+      "category": "nature_cool",
+      "brightness": 0.415
     },
     {
       "name": "image_033.jpg",
-      "size": 380011
+      "size": 380011,
+      "category": "nature_cool",
+      "brightness": 0.677
     },
     {
       "name": "image_034.jpg",
-      "size": 218428
+      "size": 218428,
+      "category": "nature_cool",
+      "brightness": 0.401
     },
     {
       "name": "image_035.jpg",
-      "size": 385727
+      "size": 385727,
+      "category": "nature_cool",
+      "brightness": 0.39
     },
     {
       "name": "image_036.jpg",
-      "size": 432038
+      "size": 432038,
+      "category": "dark_moody",
+      "brightness": 0.312
     },
     {
       "name": "image_037.jpg",
-      "size": 120800
+      "size": 120800,
+      "category": "nature_cool",
+      "brightness": 0.716
     },
     {
       "name": "image_038.jpg",
-      "size": 393650
+      "size": 393650,
+      "category": "mobile_portrait",
+      "brightness": 0.442
     },
     {
       "name": "image_039.jpg",
-      "size": 216297
+      "size": 216297,
+      "category": "nature_cool",
+      "brightness": 0.413
     },
     {
       "name": "image_040.jpg",
-      "size": 412784
+      "size": 412784,
+      "category": "warm_vibrant",
+      "brightness": 0.626
     },
     {
       "name": "image_041.jpg",
-      "size": 531887
+      "size": 531887,
+      "category": "dark_moody",
+      "brightness": 0.297
     },
     {
       "name": "image_042.jpg",
-      "size": 375702
+      "size": 375702,
+      "category": "nature_cool",
+      "brightness": 0.618
     },
     {
       "name": "image_043.jpg",
-      "size": 548414
+      "size": 548414,
+      "category": "dark_moody",
+      "brightness": 0.235
     },
     {
       "name": "image_044.jpg",
-      "size": 319294
+      "size": 319294,
+      "category": "nature_cool",
+      "brightness": 0.469
     },
     {
       "name": "image_045.jpg",
-      "size": 169449
+      "size": 169449,
+      "category": "dark_moody",
+      "brightness": 0.106
     },
     {
       "name": "image_046.jpg",
-      "size": 429208
+      "size": 429208,
+      "category": "dark_moody",
+      "brightness": 0.348
     },
     {
       "name": "image_047.jpg",
-      "size": 441798
+      "size": 441798,
+      "category": "mobile_portrait",
+      "brightness": 0.31
     },
     {
       "name": "image_048.jpg",
-      "size": 239183
+      "size": 239183,
+      "category": "warm_vibrant",
+      "brightness": 0.675
     },
     {
       "name": "image_049.jpg",
-      "size": 494802
+      "size": 494802,
+      "category": "dark_moody",
+      "brightness": 0.293
     },
     {
       "name": "image_050.jpg",
-      "size": 431307
+      "size": 431307,
+      "category": "nature_cool",
+      "brightness": 0.511
     },
     {
       "name": "image_051.jpg",
-      "size": 344486
+      "size": 344486,
+      "category": "nature_cool",
+      "brightness": 0.707
     },
     {
       "name": "image_052.jpg",
-      "size": 474210
+      "size": 474210,
+      "category": "nature_cool",
+      "brightness": 0.451
     },
     {
       "name": "image_053.jpg",
-      "size": 210689
+      "size": 210689,
+      "category": "nature_cool",
+      "brightness": 0.371
     },
     {
       "name": "image_054.jpg",
-      "size": 306465
+      "size": 306465,
+      "category": "warm_vibrant",
+      "brightness": 0.506
     },
     {
       "name": "image_055.jpg",
-      "size": 492385
+      "size": 492385,
+      "category": "warm_vibrant",
+      "brightness": 0.472
     },
     {
       "name": "image_056.jpg",
-      "size": 589028
+      "size": 589028,
+      "category": "mobile_portrait",
+      "brightness": 0.493
     },
     {
       "name": "image_057.jpg",
-      "size": 464233
+      "size": 464233,
+      "category": "minimal_bright",
+      "brightness": 0.378
     },
     {
       "name": "image_058.jpg",
-      "size": 269364
+      "size": 269364,
+      "category": "warm_vibrant",
+      "brightness": 0.6
     },
     {
       "name": "image_059.jpg",
-      "size": 472770
+      "size": 472770,
+      "category": "dark_moody",
+      "brightness": 0.168
     },
     {
       "name": "image_060.jpg",
-      "size": 173078
+      "size": 173078,
+      "category": "nature_cool",
+      "brightness": 0.647
     },
     {
       "name": "image_061.jpg",
-      "size": 496534
+      "size": 496534,
+      "category": "mobile_portrait",
+      "brightness": 0.297
     },
     {
       "name": "image_062.jpg",
-      "size": 502835
+      "size": 502835,
+      "category": "nature_cool",
+      "brightness": 0.442
     },
     {
       "name": "image_063.jpg",
-      "size": 450114
+      "size": 450114,
+      "category": "nature_cool",
+      "brightness": 0.729
     },
     {
       "name": "image_064.jpg",
-      "size": 514303
+      "size": 514303,
+      "category": "nature_cool",
+      "brightness": 0.536
     },
     {
       "name": "image_065.jpg",
-      "size": 382967
+      "size": 382967,
+      "category": "warm_vibrant",
+      "brightness": 0.514
     },
     {
       "name": "image_066.jpg",
-      "size": 377704
+      "size": 377704,
+      "category": "nature_cool",
+      "brightness": 0.55
     },
     {
       "name": "image_067.jpg",
-      "size": 333941
+      "size": 333941,
+      "category": "nature_cool",
+      "brightness": 0.445
     },
     {
       "name": "image_068.jpg",
-      "size": 296289
+      "size": 296289,
+      "category": "minimal_bright",
+      "brightness": 0.416
     },
     {
       "name": "image_069.jpg",
-      "size": 480466
+      "size": 480466,
+      "category": "minimal_bright",
+      "brightness": 0.569
     },
     {
       "name": "image_070.jpg",
-      "size": 408624
+      "size": 408624,
+      "category": "dark_moody",
+      "brightness": 0.309
     },
     {
       "name": "image_071.jpg",
-      "size": 194488
+      "size": 194488,
+      "category": "nature_cool",
+      "brightness": 0.375
     },
     {
       "name": "image_072.jpg",
-      "size": 450930
+      "size": 450930,
+      "category": "nature_cool",
+      "brightness": 0.553
     },
     {
       "name": "image_073.jpg",
-      "size": 330975
+      "size": 330975,
+      "category": "warm_vibrant",
+      "brightness": 0.54
     },
     {
       "name": "image_074.jpg",
-      "size": 349214
+      "size": 349214,
+      "category": "warm_vibrant",
+      "brightness": 0.475
     },
     {
       "name": "image_075.jpg",
-      "size": 157467
+      "size": 157467,
+      "category": "mobile_portrait",
+      "brightness": 0.188
     },
     {
       "name": "image_076.jpg",
-      "size": 338394
+      "size": 338394,
+      "category": "minimal_bright",
+      "brightness": 0.372
     },
     {
       "name": "image_077.jpg",
-      "size": 388329
+      "size": 388329,
+      "category": "nature_cool",
+      "brightness": 0.749
     },
     {
       "name": "image_078.jpg",
-      "size": 339112
+      "size": 339112,
+      "category": "nature_cool",
+      "brightness": 0.543
     },
     {
       "name": "image_079.jpg",
-      "size": 169275
+      "size": 169275,
+      "category": "minimal_bright",
+      "brightness": 0.452
     },
     {
       "name": "image_080.jpg",
-      "size": 568840
+      "size": 568840,
+      "category": "mobile_portrait",
+      "brightness": 0.752
     },
     {
       "name": "image_081.jpg",
-      "size": 546423
+      "size": 546423,
+      "category": "dark_moody",
+      "brightness": 0.229
     },
     {
       "name": "image_082.jpg",
-      "size": 178599
+      "size": 178599,
+      "category": "mobile_portrait",
+      "brightness": 0.637
     },
     {
       "name": "image_083.jpg",
-      "size": 163686
+      "size": 163686,
+      "category": "warm_vibrant",
+      "brightness": 0.664
     },
     {
       "name": "image_084.jpg",
-      "size": 564732
+      "size": 564732,
+      "category": "nature_cool",
+      "brightness": 0.513
     },
     {
       "name": "image_085.jpg",
-      "size": 391538
+      "size": 391538,
+      "category": "minimal_bright",
+      "brightness": 0.385
     },
     {
       "name": "image_086.jpg",
-      "size": 409790
+      "size": 409790,
+      "category": "nature_cool",
+      "brightness": 0.456
     },
     {
       "name": "image_087.jpg",
-      "size": 220923
+      "size": 220923,
+      "category": "nature_cool",
+      "brightness": 0.666
     },
     {
       "name": "image_088.jpg",
-      "size": 720394
+      "size": 720394,
+      "category": "nature_cool",
+      "brightness": 0.611
     },
     {
       "name": "image_089.jpg",
-      "size": 240753
+      "size": 240753,
+      "category": "minimal_bright",
+      "brightness": 0.383
     },
     {
       "name": "image_090.jpg",
-      "size": 329247
+      "size": 329247,
+      "category": "nature_cool",
+      "brightness": 0.579
     },
     {
       "name": "image_091.jpg",
-      "size": 478246
+      "size": 478246,
+      "category": "mobile_portrait",
+      "brightness": 0.43
     },
     {
       "name": "image_092.jpg",
-      "size": 364752
+      "size": 364752,
+      "category": "nature_cool",
+      "brightness": 0.582
     },
     {
       "name": "image_093.jpg",
-      "size": 157867
+      "size": 157867,
+      "category": "warm_vibrant",
+      "brightness": 0.631
     },
     {
       "name": "image_094.jpg",
-      "size": 174317
+      "size": 174317,
+      "category": "warm_vibrant",
+      "brightness": 0.377
     },
     {
       "name": "image_095.jpg",
-      "size": 518003
+      "size": 518003,
+      "category": "warm_vibrant",
+      "brightness": 0.553
     },
     {
       "name": "image_096.jpg",
-      "size": 491562
+      "size": 491562,
+      "category": "mobile_portrait",
+      "brightness": 0.659
     },
     {
       "name": "image_097.jpg",
-      "size": 247775
+      "size": 247775,
+      "category": "minimal_bright",
+      "brightness": 0.605
     },
     {
       "name": "image_098.jpg",
-      "size": 277115
+      "size": 277115,
+      "category": "minimal_bright",
+      "brightness": 0.394
     },
     {
       "name": "image_099.jpg",
-      "size": 196261
+      "size": 196261,
+      "category": "warm_vibrant",
+      "brightness": 0.537
     },
     {
       "name": "image_100.jpg",
-      "size": 361829
+      "size": 361829,
+      "category": "warm_vibrant",
+      "brightness": 0.452
     },
     {
       "name": "image_101.jpg",
-      "size": 377800
+      "size": 377800,
+      "category": "mobile_portrait",
+      "brightness": 0.765
     },
     {
       "name": "image_102.jpg",
-      "size": 305824
+      "size": 305824,
+      "category": "mobile_portrait",
+      "brightness": 0.556
     },
     {
       "name": "image_103.jpg",
-      "size": 420031
+      "size": 420031,
+      "category": "nature_cool",
+      "brightness": 0.709
     },
     {
       "name": "image_104.jpg",
-      "size": 185591
+      "size": 185591,
+      "category": "warm_vibrant",
+      "brightness": 0.367
     },
     {
       "name": "image_105.jpg",
-      "size": 366524
+      "size": 366524,
+      "category": "warm_vibrant",
+      "brightness": 0.57
     },
     {
       "name": "image_106.jpg",
-      "size": 276925
+      "size": 276925,
+      "category": "nature_cool",
+      "brightness": 0.671
     },
     {
       "name": "image_107.jpg",
-      "size": 491846
+      "size": 491846,
+      "category": "mobile_portrait",
+      "brightness": 0.482
     },
     {
       "name": "image_108.jpg",
-      "size": 533512
+      "size": 533512,
+      "category": "minimal_bright",
+      "brightness": 0.487
     },
     {
       "name": "image_109.jpg",
-      "size": 166462
+      "size": 166462,
+      "category": "dark_moody",
+      "brightness": 0.181
     },
     {
       "name": "image_110.jpg",
-      "size": 496949
+      "size": 496949,
+      "category": "mobile_portrait",
+      "brightness": 0.619
     },
     {
       "name": "image_111.jpg",
-      "size": 193906
+      "size": 193906,
+      "category": "minimal_bright",
+      "brightness": 0.537
     },
     {
       "name": "image_112.jpg",
-      "size": 219703
+      "size": 219703,
+      "category": "warm_vibrant",
+      "brightness": 0.705
     },
     {
       "name": "image_113.jpg",
-      "size": 393197
+      "size": 393197,
+      "category": "nature_cool",
+      "brightness": 0.692
     },
     {
       "name": "image_114.jpg",
-      "size": 571892
+      "size": 571892,
+      "category": "nature_cool",
+      "brightness": 0.46
     },
     {
       "name": "image_115.jpg",
-      "size": 394295
+      "size": 394295,
+      "category": "minimal_bright",
+      "brightness": 0.52
     },
     {
       "name": "image_116.jpg",
-      "size": 340035
+      "size": 340035,
+      "category": "nature_cool",
+      "brightness": 0.523
     },
     {
       "name": "image_117.jpg",
-      "size": 378781
+      "size": 378781,
+      "category": "nature_cool",
+      "brightness": 0.598
     },
     {
       "name": "image_118.jpg",
-      "size": 414570
+      "size": 414570,
+      "category": "nature_cool",
+      "brightness": 0.67
     },
     {
       "name": "image_119.jpg",
-      "size": 56053
+      "size": 56053,
+      "category": "dark_moody",
+      "brightness": 0.119
     },
     {
       "name": "image_120.jpg",
-      "size": 384768
+      "size": 384768,
+      "category": "nature_cool",
+      "brightness": 0.561
     },
     {
       "name": "image_121.jpg",
-      "size": 157964
+      "size": 157964,
+      "category": "minimal_bright",
+      "brightness": 0.391
     },
     {
       "name": "image_122.jpg",
-      "size": 519664
+      "size": 519664,
+      "category": "minimal_bright",
+      "brightness": 0.605
     },
     {
       "name": "image_123.jpg",
-      "size": 105909
+      "size": 105909,
+      "category": "minimal_bright",
+      "brightness": 0.842
     },
     {
       "name": "image_124.jpg",
-      "size": 251433
+      "size": 251433,
+      "category": "minimal_bright",
+      "brightness": 0.549
     },
     {
       "name": "image_125.jpg",
-      "size": 110061
+      "size": 110061,
+      "category": "minimal_bright",
+      "brightness": 0.662
     },
     {
       "name": "image_126.jpg",
-      "size": 346479
+      "size": 346479,
+      "category": "nature_cool",
+      "brightness": 0.58
     },
     {
       "name": "image_127.jpg",
-      "size": 486455
+      "size": 486455,
+      "category": "mobile_portrait",
+      "brightness": 0.457
     },
     {
       "name": "image_128.jpg",
-      "size": 203440
+      "size": 203440,
+      "category": "dark_moody",
+      "brightness": 0.328
     },
     {
       "name": "image_129.jpg",
-      "size": 426953
+      "size": 426953,
+      "category": "nature_cool",
+      "brightness": 0.669
     },
     {
       "name": "image_130.jpg",
-      "size": 151831
+      "size": 151831,
+      "category": "warm_vibrant",
+      "brightness": 0.459
     },
     {
       "name": "image_131.jpg",
-      "size": 391484
+      "size": 391484,
+      "category": "warm_vibrant",
+      "brightness": 0.666
     },
     {
       "name": "image_132.jpg",
-      "size": 281703
+      "size": 281703,
+      "category": "minimal_bright",
+      "brightness": 0.54
     },
     {
       "name": "image_133.jpg",
-      "size": 203267
+      "size": 203267,
+      "category": "minimal_bright",
+      "brightness": 0.549
     },
     {
       "name": "image_134.jpg",
-      "size": 432900
+      "size": 432900,
+      "category": "minimal_bright",
+      "brightness": 0.626
     },
     {
       "name": "image_135.jpg",
-      "size": 349404
+      "size": 349404,
+      "category": "nature_cool",
+      "brightness": 0.651
     },
     {
       "name": "image_136.jpg",
-      "size": 364257
+      "size": 364257,
+      "category": "minimal_bright",
+      "brightness": 0.627
     },
     {
       "name": "image_137.jpg",
-      "size": 481611
+      "size": 481611,
+      "category": "nature_cool",
+      "brightness": 0.675
     },
     {
       "name": "image_138.jpg",
-      "size": 386617
+      "size": 386617,
+      "category": "mobile_portrait",
+      "brightness": 0.656
     },
     {
       "name": "image_139.jpg",
-      "size": 133283
+      "size": 133283,
+      "category": "warm_vibrant",
+      "brightness": 0.946
     },
     {
       "name": "image_140.jpg",
-      "size": 375880
+      "size": 375880,
+      "category": "minimal_bright",
+      "brightness": 0.451
     },
     {
       "name": "image_141.jpg",
-      "size": 356212
+      "size": 356212,
+      "category": "minimal_bright",
+      "brightness": 0.655
     },
     {
       "name": "image_142.jpg",
-      "size": 448636
+      "size": 448636,
+      "category": "minimal_bright",
+      "brightness": 0.59
     },
     {
       "name": "image_143.jpg",
-      "size": 437809
+      "size": 437809,
+      "category": "nature_cool",
+      "brightness": 0.47
     },
     {
       "name": "image_144.jpg",
-      "size": 634773
+      "size": 634773,
+      "category": "mobile_portrait",
+      "brightness": 0.498
     },
     {
       "name": "image_145.jpg",
-      "size": 63418
+      "size": 63418,
+      "category": "minimal_bright",
+      "brightness": 0.513
     },
     {
       "name": "image_146.jpg",
-      "size": 607093
+      "size": 607093,
+      "category": "mobile_portrait",
+      "brightness": 0.541
     },
     {
       "name": "image_147.jpg",
-      "size": 354512
+      "size": 354512,
+      "category": "nature_cool",
+      "brightness": 0.454
     },
     {
       "name": "image_148.jpg",
-      "size": 272867
+      "size": 272867,
+      "category": "nature_cool",
+      "brightness": 0.503
     },
     {
       "name": "image_149.jpg",
-      "size": 319333
+      "size": 319333,
+      "category": "nature_cool",
+      "brightness": 0.527
     },
     {
       "name": "image_150.jpg",
-      "size": 340282
+      "size": 340282,
+      "category": "minimal_bright",
+      "brightness": 0.601
     },
     {
       "name": "image_151.jpg",
-      "size": 529641
+      "size": 529641,
+      "category": "nature_cool",
+      "brightness": 0.598
     },
     {
       "name": "image_152.jpg",
-      "size": 688425
+      "size": 688425,
+      "category": "nature_cool",
+      "brightness": 0.473
     },
     {
       "name": "image_153.jpg",
-      "size": 378665
+      "size": 378665,
+      "category": "minimal_bright",
+      "brightness": 0.651
     },
     {
       "name": "image_154.jpg",
-      "size": 283969
+      "size": 283969,
+      "category": "minimal_bright",
+      "brightness": 0.646
     },
     {
       "name": "image_155.jpg",
-      "size": 461926
+      "size": 461926,
+      "category": "nature_cool",
+      "brightness": 0.551
     },
     {
       "name": "image_156.jpg",
-      "size": 539935
+      "size": 539935,
+      "category": "mobile_portrait",
+      "brightness": 0.498
     },
     {
       "name": "image_157.jpg",
-      "size": 528136
+      "size": 528136,
+      "category": "dark_moody",
+      "brightness": 0.313
     },
     {
       "name": "image_158.jpg",
-      "size": 376518
+      "size": 376518,
+      "category": "minimal_bright",
+      "brightness": 0.472
     },
     {
       "name": "image_159.jpg",
-      "size": 299129
+      "size": 299129,
+      "category": "dark_moody",
+      "brightness": 0.358
     },
     {
       "name": "image_160.jpg",
-      "size": 564883
+      "size": 564883,
+      "category": "nature_cool",
+      "brightness": 0.593
     },
     {
       "name": "image_161.jpg",
-      "size": 177231
+      "size": 177231,
+      "category": "mobile_portrait",
+      "brightness": 0.605
     },
     {
       "name": "image_162.jpg",
-      "size": 189882
+      "size": 189882,
+      "category": "dark_moody",
+      "brightness": 0.204
     },
     {
       "name": "image_163.jpg",
-      "size": 427952
+      "size": 427952,
+      "category": "warm_vibrant",
+      "brightness": 0.458
     },
     {
       "name": "image_164.jpg",
-      "size": 534391
+      "size": 534391,
+      "category": "warm_vibrant",
+      "brightness": 0.579
     },
     {
       "name": "image_165.jpg",
-      "size": 170307
+      "size": 170307,
+      "category": "minimal_bright",
+      "brightness": 0.582
     },
     {
       "name": "image_166.jpg",
-      "size": 527918
+      "size": 527918,
+      "category": "minimal_bright",
+      "brightness": 0.414
     },
     {
       "name": "image_167.jpg",
-      "size": 673520
+      "size": 673520,
+      "category": "nature_cool",
+      "brightness": 0.585
     },
     {
       "name": "image_168.jpg",
-      "size": 184611
+      "size": 184611,
+      "category": "minimal_bright",
+      "brightness": 0.503
     },
     {
       "name": "image_169.jpg",
-      "size": 146611
+      "size": 146611,
+      "category": "minimal_bright",
+      "brightness": 0.598
     },
     {
       "name": "image_170.jpg",
-      "size": 519714
+      "size": 519714,
+      "category": "dark_moody",
+      "brightness": 0.357
     },
     {
       "name": "image_171.jpg",
-      "size": 343863
+      "size": 343863,
+      "category": "minimal_bright",
+      "brightness": 0.466
     },
     {
       "name": "image_172.jpg",
-      "size": 365416
+      "size": 365416,
+      "category": "dark_moody",
+      "brightness": 0.271
     },
     {
       "name": "image_173.jpg",
-      "size": 419852
+      "size": 419852,
+      "category": "nature_cool",
+      "brightness": 0.63
     },
     {
       "name": "image_174.jpg",
-      "size": 172241
+      "size": 172241,
+      "category": "warm_vibrant",
+      "brightness": 0.646
     },
     {
       "name": "image_175.jpg",
-      "size": 542793
+      "size": 542793,
+      "category": "minimal_bright",
+      "brightness": 0.475
     },
     {
       "name": "image_176.jpg",
-      "size": 478027
+      "size": 478027,
+      "category": "nature_cool",
+      "brightness": 0.535
     },
     {
       "name": "image_177.jpg",
-      "size": 256427
+      "size": 256427,
+      "category": "minimal_bright",
+      "brightness": 0.362
     },
     {
       "name": "image_178.jpg",
-      "size": 494414
+      "size": 494414,
+      "category": "mobile_portrait",
+      "brightness": 0.327
     },
     {
       "name": "image_179.jpg",
-      "size": 143177
+      "size": 143177,
+      "category": "nature_cool",
+      "brightness": 0.517
     },
     {
       "name": "image_180.jpg",
-      "size": 274781
+      "size": 274781,
+      "category": "warm_vibrant",
+      "brightness": 0.744
     },
     {
       "name": "image_181.jpg",
-      "size": 223574
+      "size": 223574,
+      "category": "warm_vibrant",
+      "brightness": 0.756
     },
     {
       "name": "image_182.jpg",
-      "size": 386994
+      "size": 386994,
+      "category": "nature_cool",
+      "brightness": 0.507
     },
     {
       "name": "image_183.jpg",
-      "size": 494232
+      "size": 494232,
+      "category": "mobile_portrait",
+      "brightness": 0.276
     },
     {
       "name": "image_184.jpg",
-      "size": 390837
+      "size": 390837,
+      "category": "nature_cool",
+      "brightness": 0.618
     },
     {
       "name": "image_185.jpg",
-      "size": 239270
+      "size": 239270,
+      "category": "warm_vibrant",
+      "brightness": 0.504
     },
     {
       "name": "image_186.jpg",
-      "size": 520573
+      "size": 520573,
+      "category": "minimal_bright",
+      "brightness": 0.368
     },
     {
       "name": "image_187.jpg",
-      "size": 201422
+      "size": 201422,
+      "category": "mobile_portrait",
+      "brightness": 0.316
     },
     {
       "name": "image_188.jpg",
-      "size": 439480
+      "size": 439480,
+      "category": "nature_cool",
+      "brightness": 0.57
     },
     {
       "name": "image_189.jpg",
-      "size": 399919
+      "size": 399919,
+      "category": "mobile_portrait",
+      "brightness": 0.215
     },
     {
       "name": "image_190.jpg",
-      "size": 139602
+      "size": 139602,
+      "category": "minimal_bright",
+      "brightness": 0.416
     },
     {
       "name": "image_191.jpg",
-      "size": 391319
+      "size": 391319,
+      "category": "nature_cool",
+      "brightness": 0.443
     },
     {
       "name": "image_192.jpg",
-      "size": 412620
+      "size": 412620,
+      "category": "mobile_portrait",
+      "brightness": 0.428
     },
     {
       "name": "image_193.jpg",
-      "size": 182034
+      "size": 182034,
+      "category": "warm_vibrant",
+      "brightness": 0.465
     },
     {
       "name": "image_194.jpg",
-      "size": 282809
+      "size": 282809,
+      "category": "dark_moody",
+      "brightness": 0.349
     },
     {
       "name": "image_195.jpg",
-      "size": 203526
+      "size": 203526,
+      "category": "warm_vibrant",
+      "brightness": 0.592
     },
     {
       "name": "image_196.jpg",
-      "size": 386811
+      "size": 386811,
+      "category": "warm_vibrant",
+      "brightness": 0.553
     },
     {
       "name": "image_197.jpg",
-      "size": 416794
+      "size": 416794,
+      "category": "nature_cool",
+      "brightness": 0.461
     },
     {
       "name": "image_198.jpg",
-      "size": 422226
+      "size": 422226,
+      "category": "warm_vibrant",
+      "brightness": 0.449
     },
     {
       "name": "image_199.jpg",
-      "size": 307733
+      "size": 307733,
+      "category": "nature_cool",
+      "brightness": 0.45
     },
     {
       "name": "image_200.jpg",
-      "size": 277874
+      "size": 277874,
+      "category": "dark_moody",
+      "brightness": 0.176
     },
     {
       "name": "image_201.jpg",
-      "size": 153407
+      "size": 153407,
+      "category": "dark_moody",
+      "brightness": 0.168
     },
     {
       "name": "image_202.jpg",
-      "size": 342453
+      "size": 342453,
+      "category": "mobile_portrait",
+      "brightness": 0.399
     },
     {
       "name": "image_203.jpg",
-      "size": 197004
+      "size": 197004,
+      "category": "dark_moody",
+      "brightness": 0.359
     },
     {
       "name": "image_204.jpg",
-      "size": 510871
+      "size": 510871,
+      "category": "warm_vibrant",
+      "brightness": 0.447
     },
     {
       "name": "image_205.jpg",
-      "size": 373348
+      "size": 373348,
+      "category": "nature_cool",
+      "brightness": 0.554
     },
     {
       "name": "image_206.jpg",
-      "size": 415832
+      "size": 415832,
+      "category": "nature_cool",
+      "brightness": 0.707
     },
     {
       "name": "image_207.jpg",
-      "size": 396669
+      "size": 396669,
+      "category": "mobile_portrait",
+      "brightness": 0.546
     },
     {
       "name": "image_208.jpg",
-      "size": 370557
+      "size": 370557,
+      "category": "warm_vibrant",
+      "brightness": 0.621
     },
     {
       "name": "image_209.jpg",
-      "size": 388855
+      "size": 388855,
+      "category": "warm_vibrant",
+      "brightness": 0.571
     },
     {
       "name": "image_210.jpg",
-      "size": 472105
+      "size": 472105,
+      "category": "warm_vibrant",
+      "brightness": 0.374
     },
     {
       "name": "image_211.jpg",
-      "size": 501833
+      "size": 501833,
+      "category": "nature_cool",
+      "brightness": 0.433
     },
     {
       "name": "image_212.jpg",
-      "size": 354029
+      "size": 354029,
+      "category": "mobile_portrait",
+      "brightness": 0.472
     },
     {
       "name": "image_213.jpg",
-      "size": 140641
+      "size": 140641,
+      "category": "nature_cool",
+      "brightness": 0.392
     },
     {
       "name": "image_214.jpg",
-      "size": 268379
+      "size": 268379,
+      "category": "warm_vibrant",
+      "brightness": 0.457
     },
     {
       "name": "image_215.jpg",
-      "size": 596868
+      "size": 596868,
+      "category": "dark_moody",
+      "brightness": 0.31
     },
     {
       "name": "image_216.jpg",
-      "size": 314067
+      "size": 314067,
+      "category": "nature_cool",
+      "brightness": 0.504
     },
     {
       "name": "image_217.jpg",
-      "size": 410663
+      "size": 410663,
+      "category": "mobile_portrait",
+      "brightness": 0.326
     },
     {
       "name": "image_218.jpg",
-      "size": 137759
+      "size": 137759,
+      "category": "dark_moody",
+      "brightness": 0.223
     },
     {
       "name": "image_219.jpg",
-      "size": 97886
+      "size": 97886,
+      "category": "dark_moody",
+      "brightness": 0.229
     },
     {
       "name": "image_220.jpg",
-      "size": 370555
+      "size": 370555,
+      "category": "minimal_bright",
+      "brightness": 0.458
     },
     {
       "name": "image_221.jpg",
-      "size": 500809
+      "size": 500809,
+      "category": "minimal_bright",
+      "brightness": 0.596
     },
     {
       "name": "image_222.jpg",
-      "size": 432016
+      "size": 432016,
+      "category": "dark_moody",
+      "brightness": 0.347
     },
     {
       "name": "image_223.jpg",
-      "size": 580995
+      "size": 580995,
+      "category": "warm_vibrant",
+      "brightness": 0.768
     },
     {
       "name": "image_224.jpg",
-      "size": 663185
+      "size": 663185,
+      "category": "warm_vibrant",
+      "brightness": 0.428
     },
     {
       "name": "image_225.jpg",
-      "size": 441384
+      "size": 441384,
+      "category": "warm_vibrant",
+      "brightness": 0.412
     },
     {
       "name": "image_226.jpg",
-      "size": 713022
+      "size": 713022,
+      "category": "nature_cool",
+      "brightness": 0.469
     },
     {
       "name": "image_227.jpg",
-      "size": 395615
+      "size": 395615,
+      "category": "nature_cool",
+      "brightness": 0.674
     },
     {
       "name": "image_228.jpg",
-      "size": 411295
+      "size": 411295,
+      "category": "nature_cool",
+      "brightness": 0.361
     },
     {
       "name": "image_229.jpg",
-      "size": 386490
+      "size": 386490,
+      "category": "minimal_bright",
+      "brightness": 0.753
     },
     {
       "name": "image_230.jpg",
-      "size": 324393
+      "size": 324393,
+      "category": "minimal_bright",
+      "brightness": 0.651
     },
     {
       "name": "image_231.jpg",
-      "size": 138865
+      "size": 138865,
+      "category": "minimal_bright",
+      "brightness": 0.575
     },
     {
       "name": "image_232.jpg",
-      "size": 164745
+      "size": 164745,
+      "category": "mobile_portrait",
+      "brightness": 0.431
     },
     {
       "name": "image_233.jpg",
-      "size": 423172
+      "size": 423172,
+      "category": "minimal_bright",
+      "brightness": 0.505
     },
     {
       "name": "image_234.jpg",
-      "size": 584529
+      "size": 584529,
+      "category": "nature_cool",
+      "brightness": 0.444
     },
     {
       "name": "image_235.jpg",
-      "size": 234363
+      "size": 234363,
+      "category": "minimal_bright",
+      "brightness": 0.421
     },
     {
       "name": "image_236.jpg",
-      "size": 386648
+      "size": 386648,
+      "category": "nature_cool",
+      "brightness": 0.5
     },
     {
       "name": "image_237.jpg",
-      "size": 252010
+      "size": 252010,
+      "category": "mobile_portrait",
+      "brightness": 0.219
     },
     {
       "name": "image_238.jpg",
-      "size": 392125
+      "size": 392125,
+      "category": "dark_moody",
+      "brightness": 0.188
     },
     {
       "name": "image_239.jpg",
-      "size": 212120
+      "size": 212120,
+      "category": "nature_cool",
+      "brightness": 0.538
     },
     {
       "name": "image_240.jpg",
-      "size": 130159
+      "size": 130159,
+      "category": "dark_moody",
+      "brightness": 0.09
     },
     {
       "name": "image_241.jpg",
-      "size": 207319
+      "size": 207319,
+      "category": "nature_cool",
+      "brightness": 0.558
     },
     {
       "name": "image_242.jpg",
-      "size": 415532
+      "size": 415532,
+      "category": "mobile_portrait",
+      "brightness": 0.276
     },
     {
       "name": "image_243.jpg",
-      "size": 456718
+      "size": 456718,
+      "category": "mobile_portrait",
+      "brightness": 0.389
     },
     {
       "name": "image_244.jpg",
-      "size": 366911
+      "size": 366911,
+      "category": "nature_cool",
+      "brightness": 0.415
     },
     {
       "name": "image_245.jpg",
-      "size": 451633
+      "size": 451633,
+      "category": "warm_vibrant",
+      "brightness": 0.508
     },
     {
       "name": "image_246.jpg",
-      "size": 533402
+      "size": 533402,
+      "category": "warm_vibrant",
+      "brightness": 0.622
     },
     {
       "name": "image_247.jpg",
-      "size": 281277
+      "size": 281277,
+      "category": "warm_vibrant",
+      "brightness": 0.452
     },
     {
       "name": "image_248.jpg",
-      "size": 179421
+      "size": 179421,
+      "category": "mobile_portrait",
+      "brightness": 0.513
     },
     {
       "name": "image_249.jpg",
-      "size": 701166
+      "size": 701166,
+      "category": "mobile_portrait",
+      "brightness": 0.282
     },
     {
       "name": "image_250.jpg",
-      "size": 557926
+      "size": 557926,
+      "category": "nature_cool",
+      "brightness": 0.382
     },
     {
       "name": "image_251.jpg",
-      "size": 255969
+      "size": 255969,
+      "category": "nature_cool",
+      "brightness": 0.38
     },
     {
       "name": "image_252.jpg",
-      "size": 208330
+      "size": 208330,
+      "category": "dark_moody",
+      "brightness": 0.339
     },
     {
       "name": "image_253.jpg",
-      "size": 425001
+      "size": 425001,
+      "category": "minimal_bright",
+      "brightness": 0.368
     },
     {
       "name": "image_254.jpg",
-      "size": 515627
+      "size": 515627,
+      "category": "mobile_portrait",
+      "brightness": 0.653
     },
     {
       "name": "image_255.jpg",
-      "size": 118214
+      "size": 118214,
+      "category": "warm_vibrant",
+      "brightness": 0.503
     },
     {
       "name": "image_256.jpg",
-      "size": 462949
+      "size": 462949,
+      "category": "warm_vibrant",
+      "brightness": 0.762
     },
     {
       "name": "image_257.jpg",
-      "size": 446120
+      "size": 446120,
+      "category": "mobile_portrait",
+      "brightness": 0.663
     },
     {
       "name": "image_258.jpg",
-      "size": 360542
+      "size": 360542,
+      "category": "nature_cool",
+      "brightness": 0.444
     },
     {
       "name": "image_259.jpg",
-      "size": 457189
+      "size": 457189,
+      "category": "dark_moody",
+      "brightness": 0.283
     },
     {
       "name": "image_260.jpg",
-      "size": 431162
+      "size": 431162,
+      "category": "mobile_portrait",
+      "brightness": 0.379
     },
     {
       "name": "image_261.jpg",
-      "size": 449828
+      "size": 449828,
+      "category": "mobile_portrait",
+      "brightness": 0.555
     },
     {
       "name": "image_262.jpg",
-      "size": 521791
+      "size": 521791,
+      "category": "warm_vibrant",
+      "brightness": 0.646
     },
     {
       "name": "image_263.jpg",
-      "size": 483888
+      "size": 483888,
+      "category": "warm_vibrant",
+      "brightness": 0.696
     },
     {
       "name": "image_264.jpg",
-      "size": 131082
+      "size": 131082,
+      "category": "dark_moody",
+      "brightness": 0.307
     },
     {
       "name": "image_265.jpg",
-      "size": 692725
+      "size": 692725,
+      "category": "warm_vibrant",
+      "brightness": 0.43
     },
     {
       "name": "image_266.jpg",
-      "size": 212996
+      "size": 212996,
+      "category": "minimal_bright",
+      "brightness": 0.581
     },
     {
       "name": "image_267.jpg",
-      "size": 484431
+      "size": 484431,
+      "category": "mobile_portrait",
+      "brightness": 0.249
     },
     {
       "name": "image_268.jpg",
-      "size": 199688
+      "size": 199688,
+      "category": "dark_moody",
+      "brightness": 0.205
     },
     {
       "name": "image_269.jpg",
-      "size": 213069
+      "size": 213069,
+      "category": "dark_moody",
+      "brightness": 0.275
     },
     {
       "name": "image_270.jpg",
-      "size": 336878
+      "size": 336878,
+      "category": "nature_cool",
+      "brightness": 0.633
     },
     {
       "name": "image_271.jpg",
-      "size": 177152
+      "size": 177152,
+      "category": "minimal_bright",
+      "brightness": 0.395
     },
     {
       "name": "image_272.jpg",
-      "size": 563424
+      "size": 563424,
+      "category": "warm_vibrant",
+      "brightness": 0.55
     },
     {
       "name": "image_273.jpg",
-      "size": 211348
+      "size": 211348,
+      "category": "nature_cool",
+      "brightness": 0.566
     },
     {
       "name": "image_274.jpg",
-      "size": 419541
+      "size": 419541,
+      "category": "nature_cool",
+      "brightness": 0.372
     },
     {
       "name": "image_275.jpg",
-      "size": 438291
+      "size": 438291,
+      "category": "dark_moody",
+      "brightness": 0.187
     },
     {
       "name": "image_276.jpg",
-      "size": 169050
+      "size": 169050,
+      "category": "mobile_portrait",
+      "brightness": 0.137
     },
     {
       "name": "image_277.jpg",
-      "size": 377649
+      "size": 377649,
+      "category": "dark_moody",
+      "brightness": 0.346
     },
     {
       "name": "image_278.jpg",
-      "size": 414324
+      "size": 414324,
+      "category": "dark_moody",
+      "brightness": 0.064
     },
     {
       "name": "image_279.jpg",
-      "size": 480481
+      "size": 480481,
+      "category": "mobile_portrait",
+      "brightness": 0.258
     },
     {
       "name": "image_280.jpg",
-      "size": 180064
+      "size": 180064,
+      "category": "dark_moody",
+      "brightness": 0.081
     },
     {
       "name": "image_281.jpg",
-      "size": 381359
+      "size": 381359,
+      "category": "dark_moody",
+      "brightness": 0.167
     },
     {
       "name": "image_282.jpg",
-      "size": 532440
+      "size": 532440,
+      "category": "dark_moody",
+      "brightness": 0.348
     },
     {
       "name": "image_283.jpg",
-      "size": 412466
+      "size": 412466,
+      "category": "dark_moody",
+      "brightness": 0.224
     },
     {
       "name": "image_284.jpg",
-      "size": 416729
+      "size": 416729,
+      "category": "dark_moody",
+      "brightness": 0.27
     },
     {
       "name": "image_285.jpg",
-      "size": 450467
+      "size": 450467,
+      "category": "mobile_portrait",
+      "brightness": 0.457
     },
     {
       "name": "image_286.jpg",
-      "size": 605687
+      "size": 605687,
+      "category": "dark_moody",
+      "brightness": 0.316
     },
     {
       "name": "image_287.jpg",
-      "size": 165378
+      "size": 165378,
+      "category": "nature_cool",
+      "brightness": 0.374
     },
     {
       "name": "image_288.jpg",
-      "size": 301613
+      "size": 301613,
+      "category": "dark_moody",
+      "brightness": 0.273
     },
     {
       "name": "image_289.jpg",
-      "size": 472184
+      "size": 472184,
+      "category": "dark_moody",
+      "brightness": 0.274
     },
     {
       "name": "image_290.jpg",
-      "size": 445516
+      "size": 445516,
+      "category": "dark_moody",
+      "brightness": 0.281
     },
     {
       "name": "image_291.jpg",
-      "size": 297808
+      "size": 297808,
+      "category": "warm_vibrant",
+      "brightness": 0.595
     },
     {
       "name": "image_292.jpg",
-      "size": 436537
+      "size": 436537,
+      "category": "minimal_bright",
+      "brightness": 0.608
     },
     {
       "name": "image_293.jpg",
-      "size": 257267
+      "size": 257267,
+      "category": "warm_vibrant",
+      "brightness": 0.701
     },
     {
       "name": "image_294.jpg",
-      "size": 486413
+      "size": 486413,
+      "category": "dark_moody",
+      "brightness": 0.176
     },
     {
       "name": "image_295.jpg",
-      "size": 260530
+      "size": 260530,
+      "category": "dark_moody",
+      "brightness": 0.345
     },
     {
       "name": "image_296.jpg",
-      "size": 91988
+      "size": 91988,
+      "category": "dark_moody",
+      "brightness": 0.115
     },
     {
       "name": "image_297.jpg",
-      "size": 581877
+      "size": 581877,
+      "category": "nature_cool",
+      "brightness": 0.458
     },
     {
       "name": "image_298.jpg",
-      "size": 261957
+      "size": 261957,
+      "category": "dark_moody",
+      "brightness": 0.248
     },
     {
       "name": "image_299.jpg",
-      "size": 245311
+      "size": 245311,
+      "category": "dark_moody",
+      "brightness": 0.267
     },
     {
       "name": "image_300.jpg",
-      "size": 238445
+      "size": 238445,
+      "category": "mobile_portrait",
+      "brightness": 0.4
     },
     {
       "name": "image_301.jpg",
-      "size": 324256
+      "size": 324256,
+      "category": "mobile_portrait",
+      "brightness": 0.519
     },
     {
       "name": "image_302.jpg",
-      "size": 442224
+      "size": 442224,
+      "category": "warm_vibrant",
+      "brightness": 0.438
     },
     {
       "name": "image_303.jpg",
-      "size": 507599
+      "size": 507599,
+      "category": "dark_moody",
+      "brightness": 0.157
     },
     {
       "name": "image_304.jpg",
-      "size": 449658
+      "size": 449658,
+      "category": "dark_moody",
+      "brightness": 0.315
     },
     {
       "name": "image_305.jpg",
-      "size": 119908
+      "size": 119908,
+      "category": "warm_vibrant",
+      "brightness": 0.57
     },
     {
       "name": "image_306.jpg",
-      "size": 303765
+      "size": 303765,
+      "category": "minimal_bright",
+      "brightness": 0.829
     },
     {
       "name": "image_307.jpg",
-      "size": 341626
+      "size": 341626,
+      "category": "minimal_bright",
+      "brightness": 0.591
     },
     {
       "name": "image_308.jpg",
-      "size": 443723
+      "size": 443723,
+      "category": "minimal_bright",
+      "brightness": 0.52
     },
     {
       "name": "image_309.jpg",
-      "size": 394253
+      "size": 394253,
+      "category": "minimal_bright",
+      "brightness": 0.588
     },
     {
       "name": "image_310.jpg",
-      "size": 410529
+      "size": 410529,
+      "category": "dark_moody",
+      "brightness": 0.222
     },
     {
       "name": "image_311.jpg",
-      "size": 463326
+      "size": 463326,
+      "category": "dark_moody",
+      "brightness": 0.296
     },
     {
       "name": "image_312.jpg",
-      "size": 103735
+      "size": 103735,
+      "category": "dark_moody",
+      "brightness": 0.05
     },
     {
       "name": "image_313.jpg",
-      "size": 481481
+      "size": 481481,
+      "category": "mobile_portrait",
+      "brightness": 0.123
     },
     {
       "name": "image_314.jpg",
-      "size": 161540
+      "size": 161540,
+      "category": "dark_moody",
+      "brightness": 0.128
     },
     {
       "name": "image_315.jpg",
-      "size": 403239
+      "size": 403239,
+      "category": "nature_cool",
+      "brightness": 0.603
     },
     {
       "name": "image_316.jpg",
-      "size": 616729
+      "size": 616729,
+      "category": "warm_vibrant",
+      "brightness": 0.441
     },
     {
       "name": "image_317.jpg",
-      "size": 283817
+      "size": 283817,
+      "category": "warm_vibrant",
+      "brightness": 0.658
     },
     {
       "name": "image_318.jpg",
-      "size": 135055
+      "size": 135055,
+      "category": "minimal_bright",
+      "brightness": 0.706
     },
     {
       "name": "image_319.jpg",
-      "size": 673023
+      "size": 673023,
+      "category": "nature_cool",
+      "brightness": 0.592
     },
     {
       "name": "image_320.jpg",
-      "size": 196053
+      "size": 196053,
+      "category": "minimal_bright",
+      "brightness": 0.41
     },
     {
       "name": "image_321.jpg",
-      "size": 290012
+      "size": 290012,
+      "category": "dark_moody",
+      "brightness": 0.348
     },
     {
       "name": "image_322.jpg",
-      "size": 168419
+      "size": 168419,
+      "category": "dark_moody",
+      "brightness": 0.197
     },
     {
       "name": "image_323.jpg",
-      "size": 553812
+      "size": 553812,
+      "category": "mobile_portrait",
+      "brightness": 0.169
     },
     {
       "name": "image_324.jpg",
-      "size": 157380
+      "size": 157380,
+      "category": "dark_moody",
+      "brightness": 0.164
     },
     {
       "name": "image_325.jpg",
-      "size": 540077
+      "size": 540077,
+      "category": "nature_cool",
+      "brightness": 0.419
     },
     {
       "name": "image_326.jpg",
-      "size": 571233
+      "size": 571233,
+      "category": "nature_cool",
+      "brightness": 0.445
     },
     {
       "name": "image_327.jpg",
-      "size": 142132
+      "size": 142132,
+      "category": "nature_cool",
+      "brightness": 0.853
     },
     {
       "name": "image_328.jpg",
-      "size": 283431
+      "size": 283431,
+      "category": "minimal_bright",
+      "brightness": 0.486
     },
     {
       "name": "image_329.jpg",
-      "size": 474567
+      "size": 474567,
+      "category": "nature_cool",
+      "brightness": 0.5
     },
     {
       "name": "image_330.jpg",
-      "size": 462301
+      "size": 462301,
+      "category": "nature_cool",
+      "brightness": 0.508
     },
     {
       "name": "image_331.jpg",
-      "size": 409988
+      "size": 409988,
+      "category": "mobile_portrait",
+      "brightness": 0.579
     },
     {
       "name": "image_332.jpg",
-      "size": 176675
+      "size": 176675,
+      "category": "minimal_bright",
+      "brightness": 0.417
     },
     {
       "name": "image_333.jpg",
-      "size": 428363
+      "size": 428363,
+      "category": "dark_moody",
+      "brightness": 0.211
     },
     {
       "name": "image_334.jpg",
-      "size": 389930
+      "size": 389930,
+      "category": "warm_vibrant",
+      "brightness": 0.783
     },
     {
       "name": "image_335.jpg",
-      "size": 304571
+      "size": 304571,
+      "category": "warm_vibrant",
+      "brightness": 0.76
     },
     {
       "name": "image_336.jpg",
-      "size": 472975
+      "size": 472975,
+      "category": "dark_moody",
+      "brightness": 0.173
     },
     {
       "name": "image_337.jpg",
-      "size": 468019
+      "size": 468019,
+      "category": "dark_moody",
+      "brightness": 0.222
     },
     {
       "name": "image_338.jpg",
-      "size": 212868
+      "size": 212868,
+      "category": "mobile_portrait",
+      "brightness": 0.507
     },
     {
       "name": "image_339.jpg",
-      "size": 117877
+      "size": 117877,
+      "category": "warm_vibrant",
+      "brightness": 0.464
     },
     {
       "name": "image_340.jpg",
-      "size": 387890
+      "size": 387890,
+      "category": "mobile_portrait",
+      "brightness": 0.565
     },
     {
       "name": "image_341.jpg",
-      "size": 565894
+      "size": 565894,
+      "category": "dark_moody",
+      "brightness": 0.334
     },
     {
       "name": "image_342.jpg",
-      "size": 184872
+      "size": 184872,
+      "category": "warm_vibrant",
+      "brightness": 0.8
     },
     {
       "name": "image_343.jpg",
-      "size": 154747
+      "size": 154747,
+      "category": "mobile_portrait",
+      "brightness": 0.404
     },
     {
       "name": "image_344.jpg",
-      "size": 305233
+      "size": 305233,
+      "category": "warm_vibrant",
+      "brightness": 0.425
     },
     {
       "name": "image_345.jpg",
-      "size": 206868
+      "size": 206868,
+      "category": "nature_cool",
+      "brightness": 0.673
     },
     {
       "name": "image_346.jpg",
-      "size": 246714
+      "size": 246714,
+      "category": "nature_cool",
+      "brightness": 0.796
     },
     {
       "name": "image_347.jpg",
-      "size": 418070
+      "size": 418070,
+      "category": "nature_cool",
+      "brightness": 0.658
     },
     {
       "name": "image_348.jpg",
-      "size": 425701
+      "size": 425701,
+      "category": "mobile_portrait",
+      "brightness": 0.517
     },
     {
       "name": "image_349.jpg",
-      "size": 161663
+      "size": 161663,
+      "category": "warm_vibrant",
+      "brightness": 0.658
     },
     {
       "name": "image_350.jpg",
-      "size": 451420
+      "size": 451420,
+      "category": "dark_moody",
+      "brightness": 0.232
     },
     {
       "name": "image_351.jpg",
-      "size": 315106
+      "size": 315106,
+      "category": "dark_moody",
+      "brightness": 0.225
     },
     {
       "name": "image_352.jpg",
-      "size": 157865
+      "size": 157865,
+      "category": "nature_cool",
+      "brightness": 0.543
     },
     {
       "name": "image_353.jpg",
-      "size": 289705
+      "size": 289705,
+      "category": "minimal_bright",
+      "brightness": 0.379
     },
     {
       "name": "image_354.jpg",
-      "size": 364080
+      "size": 364080,
+      "category": "dark_moody",
+      "brightness": 0.311
     },
     {
       "name": "image_355.jpg",
-      "size": 218754
+      "size": 218754,
+      "category": "mobile_portrait",
+      "brightness": 0.318
     },
     {
       "name": "image_356.jpg",
-      "size": 436160
+      "size": 436160,
+      "category": "nature_cool",
+      "brightness": 0.43
     },
     {
       "name": "image_357.jpg",
-      "size": 335465
+      "size": 335465,
+      "category": "minimal_bright",
+      "brightness": 0.792
     },
     {
       "name": "image_358.jpg",
-      "size": 461808
+      "size": 461808,
+      "category": "dark_moody",
+      "brightness": 0.294
     },
     {
       "name": "image_359.jpg",
-      "size": 134892
+      "size": 134892,
+      "category": "dark_moody",
+      "brightness": 0.244
     },
     {
       "name": "image_360.jpg",
-      "size": 639391
+      "size": 639391,
+      "category": "minimal_bright",
+      "brightness": 0.367
     },
     {
       "name": "image_361.jpg",
-      "size": 176466
+      "size": 176466,
+      "category": "dark_moody",
+      "brightness": 0.125
     },
     {
       "name": "image_362.jpg",
-      "size": 330187
+      "size": 330187,
+      "category": "minimal_bright",
+      "brightness": 0.48
     },
     {
       "name": "image_363.jpg",
-      "size": 392220
+      "size": 392220,
+      "category": "warm_vibrant",
+      "brightness": 0.744
     },
     {
       "name": "image_364.jpg",
-      "size": 239144
+      "size": 239144,
+      "category": "dark_moody",
+      "brightness": 0.324
     },
     {
       "name": "image_365.jpg",
-      "size": 139938
+      "size": 139938,
+      "category": "nature_cool",
+      "brightness": 0.455
     },
     {
       "name": "image_366.jpg",
-      "size": 185314
+      "size": 185314,
+      "category": "mobile_portrait",
+      "brightness": 0.17
     },
     {
       "name": "image_367.jpg",
-      "size": 580171
+      "size": 580171,
+      "category": "nature_cool",
+      "brightness": 0.64
     },
     {
       "name": "image_368.jpg",
-      "size": 169873
+      "size": 169873,
+      "category": "mobile_portrait",
+      "brightness": 0.533
     },
     {
       "name": "image_369.jpg",
-      "size": 263916
+      "size": 263916,
+      "category": "warm_vibrant",
+      "brightness": 0.632
     },
     {
       "name": "image_370.jpg",
-      "size": 497190
+      "size": 497190,
+      "category": "mobile_portrait",
+      "brightness": 0.381
     },
     {
       "name": "image_371.jpg",
-      "size": 658320
+      "size": 658320,
+      "category": "dark_moody",
+      "brightness": 0.36
     },
     {
       "name": "image_372.jpg",
-      "size": 266030
+      "size": 266030,
+      "category": "minimal_bright",
+      "brightness": 0.423
     },
     {
       "name": "image_373.jpg",
-      "size": 253402
+      "size": 253402,
+      "category": "mobile_portrait",
+      "brightness": 0.17
     },
     {
       "name": "image_374.jpg",
-      "size": 164803
+      "size": 164803,
+      "category": "dark_moody",
+      "brightness": 0.214
     },
     {
       "name": "image_375.jpg",
-      "size": 429737
+      "size": 429737,
+      "category": "nature_cool",
+      "brightness": 0.405
     },
     {
       "name": "image_376.jpg",
-      "size": 361044
+      "size": 361044,
+      "category": "dark_moody",
+      "brightness": 0.208
     },
     {
       "name": "image_377.jpg",
-      "size": 369716
+      "size": 369716,
+      "category": "nature_cool",
+      "brightness": 0.55
     },
     {
       "name": "image_378.jpg",
-      "size": 452894
+      "size": 452894,
+      "category": "nature_cool",
+      "brightness": 0.824
     },
     {
       "name": "image_379.jpg",
-      "size": 280430
+      "size": 280430,
+      "category": "mobile_portrait",
+      "brightness": 0.817
     },
     {
       "name": "image_380.jpg",
-      "size": 199494
+      "size": 199494,
+      "category": "minimal_bright",
+      "brightness": 0.378
     },
     {
       "name": "image_381.jpg",
-      "size": 465969
+      "size": 465969,
+      "category": "minimal_bright",
+      "brightness": 0.868
     },
     {
       "name": "image_382.jpg",
-      "size": 459603
+      "size": 459603,
+      "category": "warm_vibrant",
+      "brightness": 0.487
     },
     {
       "name": "image_383.jpg",
-      "size": 131370
+      "size": 131370,
+      "category": "minimal_bright",
+      "brightness": 0.44
     },
     {
       "name": "image_384.jpg",
-      "size": 150153
+      "size": 150153,
+      "category": "dark_moody",
+      "brightness": 0.199
     },
     {
       "name": "image_385.jpg",
-      "size": 247947
+      "size": 247947,
+      "category": "dark_moody",
+      "brightness": 0.252
     },
     {
       "name": "image_386.jpg",
-      "size": 344881
+      "size": 344881,
+      "category": "nature_cool",
+      "brightness": 0.433
     },
     {
       "name": "image_387.jpg",
-      "size": 247985
+      "size": 247985,
+      "category": "nature_cool",
+      "brightness": 0.675
     },
     {
       "name": "image_388.jpg",
-      "size": 469050
+      "size": 469050,
+      "category": "nature_cool",
+      "brightness": 0.579
     },
     {
       "name": "image_389.jpg",
-      "size": 235525
+      "size": 235525,
+      "category": "warm_vibrant",
+      "brightness": 0.492
     },
     {
       "name": "image_390.jpg",
-      "size": 342129
+      "size": 342129,
+      "category": "warm_vibrant",
+      "brightness": 0.689
     },
     {
       "name": "image_391.jpg",
-      "size": 179938
+      "size": 179938,
+      "category": "minimal_bright",
+      "brightness": 0.717
     },
     {
       "name": "image_392.jpg",
-      "size": 783902
+      "size": 783902,
+      "category": "warm_vibrant",
+      "brightness": 0.566
     },
     {
       "name": "image_393.jpg",
-      "size": 285586
+      "size": 285586,
+      "category": "nature_cool",
+      "brightness": 0.496
     },
     {
       "name": "image_394.jpg",
-      "size": 429807
+      "size": 429807,
+      "category": "dark_moody",
+      "brightness": 0.158
     },
     {
       "name": "image_395.jpg",
-      "size": 232018
+      "size": 232018,
+      "category": "dark_moody",
+      "brightness": 0.316
     },
     {
       "name": "image_396.jpg",
-      "size": 406724
+      "size": 406724,
+      "category": "nature_cool",
+      "brightness": 0.497
     },
     {
       "name": "image_397.jpg",
-      "size": 419600
+      "size": 419600,
+      "category": "nature_cool",
+      "brightness": 0.709
     },
     {
       "name": "image_398.jpg",
-      "size": 255634
+      "size": 255634,
+      "category": "nature_cool",
+      "brightness": 0.594
     },
     {
       "name": "image_399.jpg",
-      "size": 440346
+      "size": 440346,
+      "category": "dark_moody",
+      "brightness": 0.131
     },
     {
       "name": "image_400.jpg",
-      "size": 430378
+      "size": 430378,
+      "category": "dark_moody",
+      "brightness": 0.14
     },
     {
       "name": "image_401.jpg",
-      "size": 387846
+      "size": 387846,
+      "category": "dark_moody",
+      "brightness": 0.241
     },
     {
       "name": "image_402.jpg",
-      "size": 183700
+      "size": 183700,
+      "category": "nature_cool",
+      "brightness": 0.556
     },
     {
       "name": "image_403.jpg",
-      "size": 171022
+      "size": 171022,
+      "category": "mobile_portrait",
+      "brightness": 0.354
     },
     {
       "name": "image_404.jpg",
-      "size": 158301
+      "size": 158301,
+      "category": "mobile_portrait",
+      "brightness": 0.79
     },
     {
       "name": "image_405.jpg",
-      "size": 186504
+      "size": 186504,
+      "category": "mobile_portrait",
+      "brightness": 0.157
     },
     {
       "name": "image_406.jpg",
-      "size": 238667
+      "size": 238667,
+      "category": "minimal_bright",
+      "brightness": 0.574
     },
     {
       "name": "image_407.jpg",
-      "size": 400769
+      "size": 400769,
+      "category": "minimal_bright",
+      "brightness": 0.659
     },
     {
       "name": "image_408.jpg",
-      "size": 186413
+      "size": 186413,
+      "category": "dark_moody",
+      "brightness": 0.139
     },
     {
       "name": "image_409.jpg",
-      "size": 343842
+      "size": 343842,
+      "category": "warm_vibrant",
+      "brightness": 0.883
     },
     {
       "name": "image_410.jpg",
-      "size": 116669
+      "size": 116669,
+      "category": "dark_moody",
+      "brightness": 0.083
     },
     {
       "name": "image_411.jpg",
-      "size": 96879
+      "size": 96879,
+      "category": "nature_cool",
+      "brightness": 0.425
     },
     {
       "name": "image_412.jpg",
-      "size": 285745
+      "size": 285745,
+      "category": "nature_cool",
+      "brightness": 0.781
     },
     {
       "name": "image_413.jpg",
-      "size": 315460
+      "size": 315460,
+      "category": "minimal_bright",
+      "brightness": 0.416
     },
     {
       "name": "image_414.jpg",
-      "size": 143062
+      "size": 143062,
+      "category": "minimal_bright",
+      "brightness": 0.795
     },
     {
       "name": "image_415.jpg",
-      "size": 246389
+      "size": 246389,
+      "category": "dark_moody",
+      "brightness": 0.313
     },
     {
       "name": "image_416.jpg",
-      "size": 393993
+      "size": 393993,
+      "category": "nature_cool",
+      "brightness": 0.682
     },
     {
       "name": "image_417.jpg",
-      "size": 127412
+      "size": 127412,
+      "category": "dark_moody",
+      "brightness": 0.181
     },
     {
       "name": "image_418.jpg",
-      "size": 185662
+      "size": 185662,
+      "category": "minimal_bright",
+      "brightness": 0.503
     },
     {
       "name": "image_419.jpg",
-      "size": 506460
+      "size": 506460,
+      "category": "mobile_portrait",
+      "brightness": 0.614
     },
     {
       "name": "image_420.jpg",
-      "size": 104742
+      "size": 104742,
+      "category": "mobile_portrait",
+      "brightness": 0.14
     },
     {
       "name": "image_421.jpg",
-      "size": 173908
+      "size": 173908,
+      "category": "dark_moody",
+      "brightness": 0.179
     },
     {
       "name": "image_422.jpg",
-      "size": 213183
+      "size": 213183,
+      "category": "dark_moody",
+      "brightness": 0.337
     },
     {
       "name": "image_423.jpg",
-      "size": 225238
+      "size": 225238,
+      "category": "dark_moody",
+      "brightness": 0.202
     },
     {
       "name": "image_424.jpg",
-      "size": 419096
+      "size": 419096,
+      "category": "warm_vibrant",
+      "brightness": 0.481
     },
     {
       "name": "image_425.jpg",
-      "size": 97932
+      "size": 97932,
+      "category": "dark_moody",
+      "brightness": 0.34
     },
     {
       "name": "image_426.jpg",
-      "size": 144282
+      "size": 144282,
+      "category": "nature_cool",
+      "brightness": 0.664
     },
     {
       "name": "image_427.jpg",
-      "size": 188145
+      "size": 188145,
+      "category": "minimal_bright",
+      "brightness": 0.646
     },
     {
       "name": "image_428.jpg",
-      "size": 442317
+      "size": 442317,
+      "category": "minimal_bright",
+      "brightness": 0.6
     },
     {
       "name": "image_429.jpg",
-      "size": 360409
+      "size": 360409,
+      "category": "minimal_bright",
+      "brightness": 0.37
     },
     {
       "name": "image_430.jpg",
-      "size": 205927
+      "size": 205927,
+      "category": "mobile_portrait",
+      "brightness": 0.322
     },
     {
       "name": "image_431.jpg",
-      "size": 380252
+      "size": 380252,
+      "category": "dark_moody",
+      "brightness": 0.298
     },
     {
       "name": "image_432.jpg",
-      "size": 196814
+      "size": 196814,
+      "category": "minimal_bright",
+      "brightness": 0.539
     },
     {
       "name": "image_433.jpg",
-      "size": 387544
+      "size": 387544,
+      "category": "warm_vibrant",
+      "brightness": 0.886
     },
     {
       "name": "image_434.jpg",
-      "size": 444075
+      "size": 444075,
+      "category": "warm_vibrant",
+      "brightness": 0.515
     },
     {
       "name": "image_435.jpg",
-      "size": 566824
+      "size": 566824,
+      "category": "mobile_portrait",
+      "brightness": 0.609
     },
     {
       "name": "image_436.jpg",
-      "size": 119215
+      "size": 119215,
+      "category": "warm_vibrant",
+      "brightness": 0.726
     },
     {
       "name": "image_437.jpg",
-      "size": 263552
+      "size": 263552,
+      "category": "dark_moody",
+      "brightness": 0.337
     },
     {
       "name": "image_438.jpg",
-      "size": 488338
+      "size": 488338,
+      "category": "nature_cool",
+      "brightness": 0.806
     },
     {
       "name": "image_439.jpg",
-      "size": 457995
+      "size": 457995,
+      "category": "dark_moody",
+      "brightness": 0.245
     },
     {
       "name": "image_440.jpg",
-      "size": 303741
+      "size": 303741,
+      "category": "minimal_bright",
+      "brightness": 0.426
     },
     {
       "name": "image_441.jpg",
-      "size": 279000
+      "size": 279000,
+      "category": "mobile_portrait",
+      "brightness": 0.502
     },
     {
       "name": "image_442.jpg",
-      "size": 217712
+      "size": 217712,
+      "category": "nature_cool",
+      "brightness": 0.675
     },
     {
       "name": "image_443.jpg",
-      "size": 281447
+      "size": 281447,
+      "category": "dark_moody",
+      "brightness": 0.257
     },
     {
       "name": "image_444.jpg",
-      "size": 565666
+      "size": 565666,
+      "category": "dark_moody",
+      "brightness": 0.345
     },
     {
       "name": "image_445.jpg",
-      "size": 428880
+      "size": 428880,
+      "category": "mobile_portrait",
+      "brightness": 0.68
     },
     {
       "name": "image_446.jpg",
-      "size": 413900
+      "size": 413900,
+      "category": "warm_vibrant",
+      "brightness": 0.923
     },
     {
       "name": "image_447.jpg",
-      "size": 438030
+      "size": 438030,
+      "category": "warm_vibrant",
+      "brightness": 0.793
     },
     {
       "name": "image_448.jpg",
-      "size": 266606
+      "size": 266606,
+      "category": "warm_vibrant",
+      "brightness": 0.75
     },
     {
       "name": "image_449.jpg",
-      "size": 301069
+      "size": 301069,
+      "category": "warm_vibrant",
+      "brightness": 0.55
     },
     {
       "name": "image_450.jpg",
-      "size": 183296
+      "size": 183296,
+      "category": "minimal_bright",
+      "brightness": 0.575
     },
     {
       "name": "image_451.jpg",
-      "size": 673719
+      "size": 673719,
+      "category": "nature_cool",
+      "brightness": 0.484
     },
     {
       "name": "image_452.jpg",
-      "size": 100569
+      "size": 100569,
+      "category": "mobile_portrait",
+      "brightness": 0.161
     },
     {
       "name": "image_453.jpg",
-      "size": 370263
+      "size": 370263,
+      "category": "minimal_bright",
+      "brightness": 0.498
     },
     {
       "name": "image_454.jpg",
-      "size": 230807
+      "size": 230807,
+      "category": "minimal_bright",
+      "brightness": 0.696
     },
     {
       "name": "image_455.jpg",
-      "size": 236526
+      "size": 236526,
+      "category": "nature_cool",
+      "brightness": 0.382
     },
     {
       "name": "image_456.jpg",
-      "size": 395829
+      "size": 395829,
+      "category": "mobile_portrait",
+      "brightness": 0.211
     },
     {
       "name": "image_457.jpg",
-      "size": 233179
+      "size": 233179,
+      "category": "mobile_portrait",
+      "brightness": 0.345
     },
     {
       "name": "image_458.jpg",
-      "size": 410061
+      "size": 410061,
+      "category": "warm_vibrant",
+      "brightness": 0.622
     },
     {
       "name": "image_459.jpg",
-      "size": 397877
+      "size": 397877,
+      "category": "minimal_bright",
+      "brightness": 0.595
     },
     {
       "name": "image_460.jpg",
-      "size": 379431
+      "size": 379431,
+      "category": "minimal_bright",
+      "brightness": 0.816
     },
     {
       "name": "image_461.jpg",
-      "size": 138238
+      "size": 138238,
+      "category": "minimal_bright",
+      "brightness": 0.417
     },
     {
       "name": "image_462.jpg",
-      "size": 431489
+      "size": 431489,
+      "category": "minimal_bright",
+      "brightness": 0.45
     },
     {
       "name": "image_463.jpg",
-      "size": 502417
+      "size": 502417,
+      "category": "warm_vibrant",
+      "brightness": 0.429
     },
     {
       "name": "image_464.jpg",
-      "size": 221295
+      "size": 221295,
+      "category": "warm_vibrant",
+      "brightness": 0.61
     },
     {
       "name": "image_465.jpg",
-      "size": 396160
+      "size": 396160,
+      "category": "minimal_bright",
+      "brightness": 0.812
     },
     {
       "name": "image_466.jpg",
-      "size": 301669
+      "size": 301669,
+      "category": "minimal_bright",
+      "brightness": 0.554
     },
     {
       "name": "image_467.jpg",
-      "size": 279689
+      "size": 279689,
+      "category": "nature_cool",
+      "brightness": 0.438
     },
     {
       "name": "image_468.jpg",
-      "size": 429386
+      "size": 429386,
+      "category": "dark_moody",
+      "brightness": 0.222
     },
     {
       "name": "image_469.jpg",
-      "size": 119168
+      "size": 119168,
+      "category": "warm_vibrant",
+      "brightness": 0.888
     },
     {
       "name": "image_470.jpg",
-      "size": 492297
+      "size": 492297,
+      "category": "nature_cool",
+      "brightness": 0.458
     },
     {
       "name": "image_471.jpg",
-      "size": 342688
+      "size": 342688,
+      "category": "minimal_bright",
+      "brightness": 0.489
     },
     {
       "name": "image_472.jpg",
-      "size": 176776
+      "size": 176776,
+      "category": "minimal_bright",
+      "brightness": 0.745
     },
     {
       "name": "image_473.jpg",
-      "size": 432265
+      "size": 432265,
+      "category": "nature_cool",
+      "brightness": 0.431
     },
     {
       "name": "image_474.jpg",
-      "size": 421118
+      "size": 421118,
+      "category": "minimal_bright",
+      "brightness": 0.931
     },
     {
       "name": "image_475.jpg",
-      "size": 212268
+      "size": 212268,
+      "category": "minimal_bright",
+      "brightness": 0.468
     },
     {
       "name": "image_476.jpg",
-      "size": 225099
+      "size": 225099,
+      "category": "minimal_bright",
+      "brightness": 0.394
     },
     {
       "name": "image_477.jpg",
-      "size": 250027
+      "size": 250027,
+      "category": "minimal_bright",
+      "brightness": 0.449
     },
     {
       "name": "image_478.jpg",
-      "size": 191429
+      "size": 191429,
+      "category": "dark_moody",
+      "brightness": 0.121
     },
     {
       "name": "image_479.jpg",
-      "size": 375931
+      "size": 375931,
+      "category": "warm_vibrant",
+      "brightness": 0.677
     },
     {
       "name": "image_480.jpg",
-      "size": 340647
+      "size": 340647,
+      "category": "mobile_portrait",
+      "brightness": 0.712
     },
     {
       "name": "image_481.jpg",
-      "size": 493994
+      "size": 493994,
+      "category": "nature_cool",
+      "brightness": 0.821
     },
     {
       "name": "image_482.jpg",
-      "size": 497340
+      "size": 497340,
+      "category": "warm_vibrant",
+      "brightness": 0.628
     },
     {
       "name": "image_483.jpg",
-      "size": 304844
+      "size": 304844,
+      "category": "warm_vibrant",
+      "brightness": 0.423
     },
     {
       "name": "image_484.jpg",
-      "size": 199243
+      "size": 199243,
+      "category": "dark_moody",
+      "brightness": 0.129
     },
     {
       "name": "image_485.jpg",
-      "size": 180727
+      "size": 180727,
+      "category": "dark_moody",
+      "brightness": 0.265
     },
     {
       "name": "image_486.jpg",
-      "size": 161571
+      "size": 161571,
+      "category": "dark_moody",
+      "brightness": 0.313
     },
     {
       "name": "image_487.jpg",
-      "size": 227612
+      "size": 227612,
+      "category": "warm_vibrant",
+      "brightness": 0.369
     },
     {
       "name": "image_488.jpg",
-      "size": 229489
+      "size": 229489,
+      "category": "warm_vibrant",
+      "brightness": 0.634
     },
     {
       "name": "image_489.jpg",
-      "size": 496263
+      "size": 496263,
+      "category": "nature_cool",
+      "brightness": 0.542
     },
     {
       "name": "image_490.jpg",
-      "size": 705799
+      "size": 705799,
+      "category": "nature_cool",
+      "brightness": 0.46
     },
     {
       "name": "image_491.jpg",
-      "size": 295477
+      "size": 295477,
+      "category": "minimal_bright",
+      "brightness": 0.372
     },
     {
       "name": "image_492.jpg",
-      "size": 560673
+      "size": 560673,
+      "category": "dark_moody",
+      "brightness": 0.125
     },
     {
       "name": "image_493.jpg",
-      "size": 167613
+      "size": 167613,
+      "category": "dark_moody",
+      "brightness": 0.082
     },
     {
       "name": "image_494.jpg",
-      "size": 70161
+      "size": 70161,
+      "category": "dark_moody",
+      "brightness": 0.164
     },
     {
       "name": "image_495.jpg",
-      "size": 432811
+      "size": 432811,
+      "category": "minimal_bright",
+      "brightness": 0.725
     },
     {
       "name": "image_496.jpg",
-      "size": 209893
+      "size": 209893,
+      "category": "mobile_portrait",
+      "brightness": 0.312
     },
     {
       "name": "image_497.jpg",
-      "size": 435786
+      "size": 435786,
+      "category": "warm_vibrant",
+      "brightness": 0.433
     },
     {
       "name": "image_498.jpg",
-      "size": 168229
+      "size": 168229,
+      "category": "mobile_portrait",
+      "brightness": 0.611
     },
     {
       "name": "image_499.jpg",
-      "size": 190750
+      "size": 190750,
+      "category": "minimal_bright",
+      "brightness": 0.535
     },
     {
       "name": "image_500.jpg",
-      "size": 705194
+      "size": 705194,
+      "category": "mobile_portrait",
+      "brightness": 0.502
     },
     {
       "name": "image_501.jpg",
-      "size": 466917
+      "size": 466917,
+      "category": "minimal_bright",
+      "brightness": 0.588
     },
     {
       "name": "image_502.jpg",
-      "size": 107298
+      "size": 107298,
+      "category": "nature_cool",
+      "brightness": 0.735
     },
     {
       "name": "image_503.jpg",
-      "size": 468356
+      "size": 468356,
+      "category": "warm_vibrant",
+      "brightness": 0.485
     },
     {
       "name": "image_504.jpg",
-      "size": 589261
+      "size": 589261,
+      "category": "dark_moody",
+      "brightness": 0.346
     },
     {
       "name": "image_505.jpg",
-      "size": 152721
+      "size": 152721,
+      "category": "mobile_portrait",
+      "brightness": 0.093
     },
     {
       "name": "image_506.jpg",
-      "size": 181476
+      "size": 181476,
+      "category": "dark_moody",
+      "brightness": 0.12
     },
     {
       "name": "image_507.jpg",
-      "size": 125854
+      "size": 125854,
+      "category": "dark_moody",
+      "brightness": 0.072
     },
     {
       "name": "image_508.jpg",
-      "size": 434493
+      "size": 434493,
+      "category": "dark_moody",
+      "brightness": 0.252
     },
     {
       "name": "image_509.jpg",
-      "size": 435980
+      "size": 435980,
+      "category": "warm_vibrant",
+      "brightness": 0.381
     },
     {
       "name": "image_510.jpg",
-      "size": 310328
+      "size": 310328,
+      "category": "minimal_bright",
+      "brightness": 0.504
     },
     {
       "name": "image_511.jpg",
-      "size": 459601
+      "size": 459601,
+      "category": "minimal_bright",
+      "brightness": 0.401
     },
     {
       "name": "image_512.jpg",
-      "size": 521346
+      "size": 521346,
+      "category": "dark_moody",
+      "brightness": 0.229
     },
     {
       "name": "image_513.jpg",
-      "size": 445733
+      "size": 445733,
+      "category": "warm_vibrant",
+      "brightness": 0.665
     },
     {
       "name": "image_514.jpg",
-      "size": 127600
+      "size": 127600,
+      "category": "dark_moody",
+      "brightness": 0.222
     },
     {
       "name": "image_515.jpg",
-      "size": 233197
+      "size": 233197,
+      "category": "dark_moody",
+      "brightness": 0.218
     },
     {
       "name": "image_516.jpg",
-      "size": 410574
+      "size": 410574,
+      "category": "mobile_portrait",
+      "brightness": 0.197
     },
     {
       "name": "image_517.jpg",
-      "size": 201553
+      "size": 201553,
+      "category": "minimal_bright",
+      "brightness": 0.369
     },
     {
       "name": "image_518.jpg",
-      "size": 142020
+      "size": 142020,
+      "category": "warm_vibrant",
+      "brightness": 0.915
     },
     {
       "name": "image_519.jpg",
-      "size": 157084
+      "size": 157084,
+      "category": "minimal_bright",
+      "brightness": 0.464
     },
     {
       "name": "image_520.jpg",
-      "size": 425507
+      "size": 425507,
+      "category": "warm_vibrant",
+      "brightness": 0.709
     },
     {
       "name": "image_521.jpg",
-      "size": 429496
+      "size": 429496,
+      "category": "dark_moody",
+      "brightness": 0.22
     },
     {
       "name": "image_522.jpg",
-      "size": 161890
+      "size": 161890,
+      "category": "minimal_bright",
+      "brightness": 0.407
     },
     {
       "name": "image_523.jpg",
-      "size": 468305
+      "size": 468305,
+      "category": "dark_moody",
+      "brightness": 0.241
     },
     {
       "name": "image_524.jpg",
-      "size": 291135
+      "size": 291135,
+      "category": "minimal_bright",
+      "brightness": 0.368
     },
     {
       "name": "image_525.jpg",
-      "size": 265865
+      "size": 265865,
+      "category": "minimal_bright",
+      "brightness": 0.583
     },
     {
       "name": "image_526.jpg",
-      "size": 526694
+      "size": 526694,
+      "category": "mobile_portrait",
+      "brightness": 0.643
     },
     {
       "name": "image_527.jpg",
-      "size": 531145
+      "size": 531145,
+      "category": "minimal_bright",
+      "brightness": 0.495
     },
     {
       "name": "image_528.jpg",
-      "size": 351903
+      "size": 351903,
+      "category": "nature_cool",
+      "brightness": 0.465
     },
     {
       "name": "image_529.jpg",
-      "size": 488699
+      "size": 488699,
+      "category": "nature_cool",
+      "brightness": 0.706
     },
     {
       "name": "image_530.jpg",
-      "size": 385657
+      "size": 385657,
+      "category": "mobile_portrait",
+      "brightness": 0.22
     },
     {
       "name": "image_531.jpg",
-      "size": 297920
+      "size": 297920,
+      "category": "dark_moody",
+      "brightness": 0.123
     },
     {
       "name": "image_532.jpg",
-      "size": 472429
+      "size": 472429,
+      "category": "warm_vibrant",
+      "brightness": 0.792
     },
     {
       "name": "image_533.jpg",
-      "size": 285635
+      "size": 285635,
+      "category": "minimal_bright",
+      "brightness": 0.453
     },
     {
       "name": "image_534.jpg",
-      "size": 148996
+      "size": 148996,
+      "category": "minimal_bright",
+      "brightness": 0.558
     },
     {
       "name": "image_535.jpg",
-      "size": 176638
+      "size": 176638,
+      "category": "dark_moody",
+      "brightness": 0.278
     },
     {
       "name": "image_536.jpg",
-      "size": 492084
+      "size": 492084,
+      "category": "mobile_portrait",
+      "brightness": 0.359
     },
     {
       "name": "image_537.jpg",
-      "size": 295269
+      "size": 295269,
+      "category": "dark_moody",
+      "brightness": 0.353
     },
     {
       "name": "image_538.jpg",
-      "size": 161665
+      "size": 161665,
+      "category": "nature_cool",
+      "brightness": 0.831
     },
     {
       "name": "image_539.jpg",
-      "size": 218562
+      "size": 218562,
+      "category": "nature_cool",
+      "brightness": 0.415
     },
     {
       "name": "image_540.jpg",
-      "size": 373185
+      "size": 373185,
+      "category": "nature_cool",
+      "brightness": 0.56
     },
     {
       "name": "image_541.jpg",
-      "size": 193607
+      "size": 193607,
+      "category": "minimal_bright",
+      "brightness": 0.496
     },
     {
       "name": "image_542.jpg",
-      "size": 238105
+      "size": 238105,
+      "category": "nature_cool",
+      "brightness": 0.533
     },
     {
       "name": "image_543.jpg",
-      "size": 106504
+      "size": 106504,
+      "category": "minimal_bright",
+      "brightness": 0.539
     },
     {
       "name": "image_544.jpg",
-      "size": 220370
+      "size": 220370,
+      "category": "minimal_bright",
+      "brightness": 0.785
     },
     {
       "name": "image_545.jpg",
-      "size": 429333
+      "size": 429333,
+      "category": "mobile_portrait",
+      "brightness": 0.491
     },
     {
       "name": "image_546.jpg",
-      "size": 438235
+      "size": 438235,
+      "category": "minimal_bright",
+      "brightness": 0.568
     },
     {
       "name": "image_547.jpg",
-      "size": 213936
+      "size": 213936,
+      "category": "nature_cool",
+      "brightness": 0.706
     },
     {
       "name": "image_548.jpg",
-      "size": 421673
+      "size": 421673,
+      "category": "nature_cool",
+      "brightness": 0.549
     },
     {
       "name": "image_549.jpg",
-      "size": 487975
+      "size": 487975,
+      "category": "minimal_bright",
+      "brightness": 0.611
     },
     {
       "name": "image_550.jpg",
-      "size": 128944
+      "size": 128944,
+      "category": "mobile_portrait",
+      "brightness": 0.597
     },
     {
       "name": "image_551.jpg",
-      "size": 193765
+      "size": 193765,
+      "category": "minimal_bright",
+      "brightness": 0.523
     },
     {
       "name": "image_552.jpg",
-      "size": 278227
+      "size": 278227,
+      "category": "nature_cool",
+      "brightness": 0.762
     },
     {
       "name": "image_553.jpg",
-      "size": 441732
+      "size": 441732,
+      "category": "nature_cool",
+      "brightness": 0.497
     },
     {
       "name": "image_554.jpg",
-      "size": 156520
+      "size": 156520,
+      "category": "dark_moody",
+      "brightness": 0.138
     },
     {
       "name": "image_555.jpg",
-      "size": 350083
+      "size": 350083,
+      "category": "mobile_portrait",
+      "brightness": 0.229
     },
     {
       "name": "image_556.jpg",
-      "size": 251144
+      "size": 251144,
+      "category": "dark_moody",
+      "brightness": 0.255
     },
     {
       "name": "image_557.jpg",
-      "size": 287647
+      "size": 287647,
+      "category": "warm_vibrant",
+      "brightness": 0.806
     },
     {
       "name": "image_558.jpg",
-      "size": 194988
+      "size": 194988,
+      "category": "dark_moody",
+      "brightness": 0.182
     },
     {
       "name": "image_559.jpg",
-      "size": 444512
+      "size": 444512,
+      "category": "nature_cool",
+      "brightness": 0.423
     },
     {
       "name": "image_560.jpg",
-      "size": 273738
+      "size": 273738,
+      "category": "nature_cool",
+      "brightness": 0.665
     },
     {
       "name": "image_561.jpg",
-      "size": 505785
+      "size": 505785,
+      "category": "mobile_portrait",
+      "brightness": 0.711
     },
     {
       "name": "image_562.jpg",
-      "size": 438144
+      "size": 438144,
+      "category": "minimal_bright",
+      "brightness": 0.568
     },
     {
       "name": "image_563.jpg",
-      "size": 316416
+      "size": 316416,
+      "category": "nature_cool",
+      "brightness": 0.863
     },
     {
       "name": "image_564.jpg",
-      "size": 413653
+      "size": 413653,
+      "category": "dark_moody",
+      "brightness": 0.345
     },
     {
       "name": "image_565.jpg",
-      "size": 206759
+      "size": 206759,
+      "category": "nature_cool",
+      "brightness": 0.632
     },
     {
       "name": "image_566.jpg",
-      "size": 358417
+      "size": 358417,
+      "category": "mobile_portrait",
+      "brightness": 0.155
     },
     {
       "name": "image_567.jpg",
-      "size": 191115
+      "size": 191115,
+      "category": "nature_cool",
+      "brightness": 0.582
     },
     {
       "name": "image_568.jpg",
-      "size": 500758
+      "size": 500758,
+      "category": "nature_cool",
+      "brightness": 0.473
     },
     {
       "name": "image_569.jpg",
-      "size": 138515
+      "size": 138515,
+      "category": "dark_moody",
+      "brightness": 0.238
     },
     {
       "name": "image_570.jpg",
-      "size": 186291
+      "size": 186291,
+      "category": "minimal_bright",
+      "brightness": 0.488
     },
     {
       "name": "image_571.jpg",
-      "size": 125619
+      "size": 125619,
+      "category": "mobile_portrait",
+      "brightness": 0.277
     },
     {
       "name": "image_572.jpg",
-      "size": 125196
+      "size": 125196,
+      "category": "minimal_bright",
+      "brightness": 0.773
     },
     {
       "name": "image_573.jpg",
-      "size": 154670
+      "size": 154670,
+      "category": "dark_moody",
+      "brightness": 0.359
     },
     {
       "name": "image_574.jpg",
-      "size": 561284
+      "size": 561284,
+      "category": "mobile_portrait",
+      "brightness": 0.899
     },
     {
       "name": "image_575.jpg",
-      "size": 174693
+      "size": 174693,
+      "category": "minimal_bright",
+      "brightness": 0.5
     },
     {
       "name": "image_576.jpg",
-      "size": 368424
+      "size": 368424,
+      "category": "warm_vibrant",
+      "brightness": 0.827
     },
     {
       "name": "image_577.jpg",
-      "size": 569553
+      "size": 569553,
+      "category": "nature_cool",
+      "brightness": 0.559
     },
     {
       "name": "image_578.jpg",
-      "size": 394942
+      "size": 394942,
+      "category": "dark_moody",
+      "brightness": 0.353
     },
     {
       "name": "image_579.jpg",
-      "size": 186869
+      "size": 186869,
+      "category": "mobile_portrait",
+      "brightness": 0.424
     },
     {
       "name": "image_580.jpg",
-      "size": 134745
+      "size": 134745,
+      "category": "dark_moody",
+      "brightness": 0.318
     },
     {
       "name": "image_581.jpg",
-      "size": 108560
+      "size": 108560,
+      "category": "dark_moody",
+      "brightness": 0.235
     },
     {
       "name": "image_582.jpg",
-      "size": 355090
+      "size": 355090,
+      "category": "warm_vibrant",
+      "brightness": 0.54
     },
     {
       "name": "image_583.jpg",
-      "size": 215077
+      "size": 215077,
+      "category": "mobile_portrait",
+      "brightness": 0.404
     },
     {
       "name": "image_584.jpg",
-      "size": 381341
+      "size": 381341,
+      "category": "nature_cool",
+      "brightness": 0.504
     },
     {
       "name": "image_585.jpg",
-      "size": 514574
+      "size": 514574,
+      "category": "mobile_portrait",
+      "brightness": 0.728
     },
     {
       "name": "image_586.jpg",
-      "size": 58190
+      "size": 58190,
+      "category": "mobile_portrait",
+      "brightness": 0.256
     },
     {
       "name": "image_587.jpg",
-      "size": 188781
+      "size": 188781,
+      "category": "nature_cool",
+      "brightness": 0.919
     },
     {
       "name": "image_588.jpg",
-      "size": 466302
+      "size": 466302,
+      "category": "dark_moody",
+      "brightness": 0.153
     },
     {
       "name": "image_589.jpg",
-      "size": 465874
+      "size": 465874,
+      "category": "minimal_bright",
+      "brightness": 0.676
     },
     {
       "name": "image_590.jpg",
-      "size": 88639
+      "size": 88639,
+      "category": "dark_moody",
+      "brightness": 0.193
     },
     {
       "name": "image_591.jpg",
-      "size": 184892
+      "size": 184892,
+      "category": "warm_vibrant",
+      "brightness": 0.685
     },
     {
       "name": "image_592.jpg",
-      "size": 233779
+      "size": 233779,
+      "category": "warm_vibrant",
+      "brightness": 0.62
     },
     {
       "name": "image_593.jpg",
-      "size": 130543
+      "size": 130543,
+      "category": "warm_vibrant",
+      "brightness": 0.434
     },
     {
       "name": "image_594.jpg",
-      "size": 112245
+      "size": 112245,
+      "category": "dark_moody",
+      "brightness": 0.319
     },
     {
       "name": "image_595.jpg",
-      "size": 262253
+      "size": 262253,
+      "category": "warm_vibrant",
+      "brightness": 0.494
     },
     {
       "name": "image_596.jpg",
-      "size": 142639
+      "size": 142639,
+      "category": "warm_vibrant",
+      "brightness": 0.73
     },
     {
       "name": "image_597.jpg",
-      "size": 161705
+      "size": 161705,
+      "category": "minimal_bright",
+      "brightness": 0.688
     },
     {
       "name": "image_598.jpg",
-      "size": 434506
+      "size": 434506,
+      "category": "nature_cool",
+      "brightness": 0.432
     },
     {
       "name": "image_599.jpg",
-      "size": 426251
+      "size": 426251,
+      "category": "mobile_portrait",
+      "brightness": 0.303
     },
     {
       "name": "image_600.jpg",
-      "size": 156069
+      "size": 156069,
+      "category": "minimal_bright",
+      "brightness": 0.919
     },
     {
       "name": "image_601.jpg",
-      "size": 198990
+      "size": 198990,
+      "category": "mobile_portrait",
+      "brightness": 0.673
     },
     {
       "name": "image_602.jpg",
-      "size": 388693
+      "size": 388693,
+      "category": "warm_vibrant",
+      "brightness": 0.495
     },
     {
       "name": "image_603.jpg",
-      "size": 634773
+      "size": 634773,
+      "category": "mobile_portrait",
+      "brightness": 0.498
     },
     {
       "name": "image_604.jpg",
-      "size": 178156
+      "size": 178156,
+      "category": "dark_moody",
+      "brightness": 0.181
     },
     {
       "name": "image_605.jpg",
-      "size": 528136
+      "size": 528136,
+      "category": "dark_moody",
+      "brightness": 0.313
     },
     {
       "name": "image_606.jpg",
-      "size": 479796
+      "size": 479796,
+      "category": "minimal_bright",
+      "brightness": 0.423
     },
     {
       "name": "image_607.jpg",
-      "size": 358138
+      "size": 358138,
+      "category": "mobile_portrait",
+      "brightness": 0.564
     },
     {
       "name": "image_608.jpg",
-      "size": 297027
+      "size": 297027,
+      "category": "dark_moody",
+      "brightness": 0.297
     },
     {
       "name": "image_609.jpg",
-      "size": 422226
+      "size": 422226,
+      "category": "warm_vibrant",
+      "brightness": 0.449
     },
     {
       "name": "image_610.jpg",
-      "size": 456486
+      "size": 456486,
+      "category": "minimal_bright",
+      "brightness": 0.384
     },
     {
       "name": "image_611.jpg",
-      "size": 580171
+      "size": 580171,
+      "category": "nature_cool",
+      "brightness": 0.64
     },
     {
       "name": "image_612.jpg",
-      "size": 349214
+      "size": 349214,
+      "category": "warm_vibrant",
+      "brightness": 0.475
     }
   ]
 }

@@ -7,7 +7,7 @@
   const BYTES_PER_GB = 1024 * 1024 * 1024;
   const MIN_SIZE_GB = 0.2;       // no upper limit
   const DEPTH = 15;
-  const FETCH_CONCURRENCY = 6;
+  const FETCH_CONCURRENCY = 12;
 
   // Filler files pad the archive up to the requested extracted size without
   // bloating the actual .zip: they're all-zero buffers written with DEFLATE,
@@ -138,7 +138,7 @@
 
   async function loadManifest() {
     if (!manifestPromise) {
-      manifestPromise = fetch(MANIFEST_URL)
+      manifestPromise = fetch(MANIFEST_URL, { cache: "no-store" })
         .then((res) => {
           if (!res.ok) {
             throw new Error(`Could not load image manifest (HTTP ${res.status}).`);
@@ -199,120 +199,9 @@
     return selected;
   }
 
-  /**
-   * Classify an image into one of the 5 visual categories using a 32x32 canvas
-   * sample (direct browser port of classify_image in create_wallpaper_zip.py).
-   */
-  function createClassifier() {
-    const canvas = document.createElement("canvas");
-    canvas.width = 32;
-    canvas.height = 32;
-    const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  const VALID_CATEGORIES = new Set(CATEGORY_SPECS.map((spec) => spec.key));
 
-    async function decodeImage(blob) {
-      if (typeof createImageBitmap === "function") {
-        const bitmap = await createImageBitmap(blob);
-        return {
-          source: bitmap,
-          width: bitmap.width,
-          height: bitmap.height,
-          cleanup: () => bitmap.close(),
-        };
-      }
-
-      const url = URL.createObjectURL(blob);
-      try {
-        const img = await new Promise((resolve, reject) => {
-          const el = new Image();
-          el.onload = () => resolve(el);
-          el.onerror = () => reject(new Error("Image decode failed"));
-          el.src = url;
-        });
-        return {
-          source: img,
-          width: img.naturalWidth,
-          height: img.naturalHeight,
-          cleanup: () => URL.revokeObjectURL(url),
-        };
-      } catch (err) {
-        URL.revokeObjectURL(url);
-        throw err;
-      }
-    }
-
-    return async function classifyImage(buffer) {
-      if (!ctx) {
-        return { category: "minimal_bright", brightness: 0.5 };
-      }
-
-      try {
-        const blob = new Blob([buffer], { type: "image/jpeg" });
-        const decoded = await decodeImage(blob);
-        let pixels;
-        const { width, height } = decoded;
-
-        try {
-          ctx.clearRect(0, 0, 32, 32);
-          ctx.drawImage(decoded.source, 0, 0, 32, 32);
-          pixels = ctx.getImageData(0, 0, 32, 32).data;
-        } finally {
-          decoded.cleanup();
-        }
-
-        const totalPixels = pixels.length / 4;
-        let sumR = 0;
-        let sumG = 0;
-        let sumB = 0;
-        let greens = 0;
-        let blues = 0;
-        let warms = 0;
-
-        for (let i = 0; i < pixels.length; i += 4) {
-          const r = pixels[i];
-          const g = pixels[i + 1];
-          const b = pixels[i + 2];
-          sumR += r;
-          sumG += g;
-          sumB += b;
-          if (g > r + 15 && g > b + 10) greens++;
-          if (b > r + 15 && b > g + 5) blues++;
-          if (r > b + 25 && r > 100) warms++;
-        }
-
-        const avgR = sumR / totalPixels / 255;
-        const avgG = sumG / totalPixels / 255;
-        const avgB = sumB / totalPixels / 255;
-        const val = Math.max(avgR, avgG, avgB);
-
-        const greenRatio = greens / totalPixels;
-        const blueRatio = blues / totalPixels;
-        const warmRatio = warms / totalPixels;
-
-        let category;
-        if (height > width * 1.05) {
-          category = "mobile_portrait";
-        } else if (val < 0.36) {
-          category = "dark_moody";
-        } else if ((greenRatio + blueRatio) > 0.25 && (greenRatio > 0.14 || blueRatio > 0.18)) {
-          category = "nature_cool";
-        } else if (warmRatio > 0.25) {
-          category = "warm_vibrant";
-        } else {
-          category = "minimal_bright";
-        }
-
-        return {
-          category,
-          brightness: Math.round(val * 1000) / 1000,
-        };
-      } catch {
-        return { category: "minimal_bright", brightness: 0.5 };
-      }
-    };
-  }
-
-  async function fetchAndClassifyImages(selectedImages, onProgress) {
-    const classifyImage = createClassifier();
+  async function fetchImages(selectedImages, onProgress) {
     const results = new Array(selectedImages.length);
     let nextIndex = 0;
     let completed = 0;
@@ -322,18 +211,17 @@
         const currentIndex = nextIndex++;
         const item = selectedImages[currentIndex];
         const response = await fetch(`${IMAGES_BASE_URL}${encodeURIComponent(item.name)}`, {
-          cache: "force-cache",
+          cache: "no-store",
         });
         if (!response.ok) {
           throw new Error(`Failed to fetch ${item.name} (HTTP ${response.status}).`);
         }
         const buffer = await response.arrayBuffer();
-        const meta = await classifyImage(buffer);
         results[currentIndex] = {
           name: item.name,
           data: new Uint8Array(buffer),
-          category: meta.category,
-          brightness: meta.brightness,
+          category: VALID_CATEGORIES.has(item.category) ? item.category : "minimal_bright",
+          brightness: typeof item.brightness === "number" ? item.brightness : 0.5,
         };
         completed++;
         onProgress(completed, selectedImages.length);
@@ -426,10 +314,10 @@
       const selectedImages = selectImagesForTargetSize(manifest.images, targetBytes, noteBytes);
 
       setBusy(true, "Fetching images...");
-      setProgressStatus(`Loading & categorizing 0 / ${selectedImages.length} images...`);
+      setProgressStatus(`Loading images 0 / ${selectedImages.length}...`);
 
-      const classifiedImages = await fetchAndClassifyImages(selectedImages, (done, total) => {
-        setProgressStatus(`Loading & categorizing ${done} / ${total} images...`);
+      const classifiedImages = await fetchImages(selectedImages, (done, total) => {
+        setProgressStatus(`Loading images ${done} / ${total}...`);
       });
 
       const buckets = Object.fromEntries(CATEGORY_SPECS.map((spec) => [spec.key, []]));
