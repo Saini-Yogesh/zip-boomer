@@ -10,7 +10,7 @@ from PIL import Image
 import os
 
 # ── Only change these two ──────────────────────────────────────
-SIZE_GB = 0.6456              # Total extracted size in GB (e.g. 1, 2, 4)
+SIZE_GB = 1              # Total extracted size in GB (e.g. 1, 2, 4)
 FILE_SIZE_MB = 100       # Size of each filler file in MB
 
 # ── Derived (don't touch) ──────────────────────────────────────

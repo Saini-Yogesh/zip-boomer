@@ -4,10 +4,19 @@
   const MANIFEST_URL = "./images-manifest.json";
   const IMAGES_BASE_URL = "./sample-images/";
   const BYTES_PER_MB = 1024 * 1024;
-  const MIN_SIZE_MB = 1;
-  const MAX_SIZE_MB = 100;
+  const BYTES_PER_GB = 1024 * 1024 * 1024;
+  const MIN_SIZE_GB = 0.2;       // no upper limit
   const DEPTH = 15;
   const FETCH_CONCURRENCY = 6;
+
+  // Filler files pad the archive up to the requested extracted size without
+  // bloating the actual .zip: they're all-zero buffers written with DEFLATE,
+  // which compresses them down to almost nothing while still expanding to
+  // their full size on extraction (mirrors write_big_files() in create_wallpaper_zip.py).
+  const FILLER_FILE_MB = 100;
+  const FILLER_CHUNK_BYTES = FILLER_FILE_MB * BYTES_PER_MB;
+  const FILLER_PREFIX = "filler";
+  const FILLER_EXT = ".bin";
 
   // 5 fixed wallpaper categories, each 15 folders deep (ported from create_wallpaper_zip.py).
   const CATEGORY_SPECS = [
@@ -73,14 +82,51 @@
   const generateBtn = document.getElementById("generate-btn");
   const btnLabel = generateBtn.querySelector(".btn-label");
   const statusEl = document.getElementById("status");
-  const sizeHintEl = document.getElementById("size-hint");
 
   let manifestPromise = null;
-  let maxAllowedMb = MAX_SIZE_MB;
+  let timerId = null;
+  let timerStart = 0;
+  let currentProgressText = "";
+
+  function formatElapsed(ms) {
+    const totalSeconds = Math.max(0, Math.floor(ms / 1000));
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    const mm = String(minutes).padStart(2, "0");
+    const ss = String(seconds).padStart(2, "0");
+    return hours > 0 ? `${hours}:${mm}:${ss}` : `${mm}:${ss}`;
+  }
 
   function setStatus(text, tone = "") {
     statusEl.textContent = text;
     statusEl.className = "status" + (tone ? ` is-${tone}` : "");
+  }
+
+  function setProgressStatus(text) {
+    currentProgressText = text;
+    const elapsed = formatElapsed(Date.now() - timerStart);
+    setStatus(`${currentProgressText} · ${elapsed}`);
+  }
+
+  function startTimer() {
+    stopTimer();
+    timerStart = Date.now();
+    timerId = setInterval(() => {
+      if (currentProgressText) {
+        const elapsed = formatElapsed(Date.now() - timerStart);
+        setStatus(`${currentProgressText} · ${elapsed}`);
+      }
+    }, 1000);
+  }
+
+  function stopTimer() {
+    if (timerId !== null) {
+      clearInterval(timerId);
+      timerId = null;
+    }
+    currentProgressText = "";
+    return timerStart ? formatElapsed(Date.now() - timerStart) : "00:00";
   }
 
   function setBusy(isBusy, labelText = "Generate & Download ZIP") {
@@ -103,10 +149,6 @@
           if (!data || !Array.isArray(data.images) || data.images.length === 0) {
             throw new Error("Image manifest is empty.");
           }
-          const availableMb = Math.floor(data.totalBytes / BYTES_PER_MB);
-          maxAllowedMb = Math.max(MIN_SIZE_MB, Math.min(MAX_SIZE_MB, availableMb));
-          sizeInput.max = String(maxAllowedMb);
-          sizeHintEl.textContent = `Allowed range: ${MIN_SIZE_MB}–${maxAllowedMb} MB`;
           return data;
         })
         .catch((err) => {
@@ -127,8 +169,8 @@
   }
 
   /**
-   * Select unique images from the manifest so the resulting STORE ZIP matches
-   * the requested size closely without exceeding the bounded target or padding.
+   * Select unique images from the manifest so the real-image portion of the
+   * ZIP stays within budget. Filler (added separately) makes up the rest.
    */
   function selectImagesForTargetSize(manifestImages, targetBytes, noteBytes) {
     const folderCount = CATEGORY_SPECS.length * DEPTH;
@@ -306,6 +348,37 @@
     return results;
   }
 
+  /**
+   * Pad the archive with filler files up to `totalBytes`, split into chunks of
+   * at most `maxFileBytes`, written into `folderPath` with DEFLATE compression.
+   * Reuses one zero-filled buffer across every full-size chunk so a large
+   * target doesn't allocate that many GB of browser memory.
+   */
+  function buildFillerFiles(zip, folderPath, totalBytes, maxFileBytes) {
+    if (totalBytes <= 0) return 0;
+
+    const fullChunk = new Uint8Array(maxFileBytes); // zero-filled by default
+    let remaining = totalBytes;
+    let fileCount = 0;
+
+    while (remaining > 0) {
+      fileCount += 1;
+      const fileBytes = Math.min(maxFileBytes, remaining);
+      const name = `${folderPath}/${FILLER_PREFIX}_${String(fileCount).padStart(4, "0")}${FILLER_EXT}`;
+      // Share the same buffer for full-size chunks; slice a view (no copy) for the remainder.
+      const data = fileBytes === maxFileBytes ? fullChunk : fullChunk.subarray(0, fileBytes);
+
+      zip.file(name, data, {
+        compression: "DEFLATE",
+        compressionOptions: { level: 9 },
+      });
+
+      remaining -= fileBytes;
+    }
+
+    return fileCount;
+  }
+
   function triggerDownload(blob, filename) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
@@ -317,6 +390,10 @@
     setTimeout(() => URL.revokeObjectURL(url), 10000);
   }
 
+  function formatGbLabel(gb) {
+    return Number.isInteger(gb) ? String(gb) : gb.toFixed(2).replace(/0+$/, "").replace(/\.$/, "");
+  }
+
   async function handleGenerate(event) {
     event.preventDefault();
 
@@ -326,39 +403,33 @@
     }
 
     const rawSize = sizeInput.value.trim();
-    const requestedMb = Number(rawSize);
-    if (!rawSize || !Number.isFinite(requestedMb) || requestedMb < MIN_SIZE_MB || requestedMb > maxAllowedMb) {
-      setStatus(`Enter a valid ZIP size between ${MIN_SIZE_MB} and ${maxAllowedMb} MB.`, "error");
+    const requestedGb = Number(rawSize);
+    if (!rawSize || !Number.isFinite(requestedGb) || requestedGb < MIN_SIZE_GB) {
+      setStatus(`Enter a size of at least ${MIN_SIZE_GB} GB.`, "error");
       sizeInput.focus();
       return;
     }
 
-    const safeSizeLabel = Number.isInteger(requestedMb)
-      ? String(requestedMb)
-      : requestedMb.toFixed(1).replace(/\.0$/, "");
-    const folderNote = `Requested ZIP size: ${safeSizeLabel} MB\nThis is the last folder.\n`;
+    const safeSizeLabel = formatGbLabel(requestedGb);
+    const folderNote = `Requested extracted size: ${safeSizeLabel} GB\nThis is the last folder.\n`;
     const noteBytes = new TextEncoder().encode(folderNote).length;
 
     setBusy(true, "Preparing...");
-    setStatus("Loading image catalog...");
+    startTimer();
+    setProgressStatus("Loading image catalog...");
 
     try {
       const manifest = await loadManifest();
 
-      // Re-check against dynamically verified manifest ceiling.
-      if (requestedMb > maxAllowedMb) {
-        setStatus(`Maximum available archive size is ${maxAllowedMb} MB.`, "error");
-        return;
-      }
-
-      const targetBytes = Math.round(requestedMb * BYTES_PER_MB);
+      const targetBytes = Math.round(requestedGb * BYTES_PER_GB);
+      // Pack as many real images as fit; filler (added below) makes up the rest.
       const selectedImages = selectImagesForTargetSize(manifest.images, targetBytes, noteBytes);
 
       setBusy(true, "Fetching images...");
-      setStatus(`Loading & categorizing 0 / ${selectedImages.length} images...`);
+      setProgressStatus(`Loading & categorizing 0 / ${selectedImages.length} images...`);
 
       const classifiedImages = await fetchAndClassifyImages(selectedImages, (done, total) => {
-        setStatus(`Loading & categorizing ${done} / ${total} images...`);
+        setProgressStatus(`Loading & categorizing ${done} / ${total} images...`);
       });
 
       const buckets = Object.fromEntries(CATEGORY_SPECS.map((spec) => [spec.key, []]));
@@ -367,9 +438,10 @@
       }
 
       setBusy(true, "Building ZIP...");
-      setStatus("Assembling archive...");
+      setProgressStatus("Assembling archive...");
 
       const zip = new window.JSZip();
+      const totalImageBytes = classifiedImages.reduce((sum, img) => sum + img.data.length, 0);
 
       for (const spec of CATEGORY_SPECS) {
         const items = buckets[spec.key];
@@ -395,35 +467,45 @@
         });
       }
 
+      // Pad the remainder of the requested extracted size with compressible filler.
+      const fillerBytes = Math.max(0, targetBytes - totalImageBytes - noteBytes);
+      if (fillerBytes > 0) {
+        setProgressStatus("Preparing archive data...");
+        const fillerFolder = FIXED_CATEGORY_FOLDERS.minimal_bright[DEPTH - 1];
+        buildFillerFiles(zip, fillerFolder, fillerBytes, FILLER_CHUNK_BYTES);
+      }
+
+      setProgressStatus("Packaging ZIP (0%)...");
+
       const blob = await zip.generateAsync(
         { type: "blob", compression: "STORE" },
         (metadata) => {
-          setStatus(`Packaging ZIP (${Math.round(metadata.percent)}%)...`);
+          setProgressStatus(`Packaging ZIP (${Math.round(metadata.percent)}%)...`);
         }
       );
 
-      const filename = `zipboomer-${safeSizeLabel}mb.zip`;
+      const filename = `zipboomer-${safeSizeLabel}gb.zip`;
+      const elapsed = stopTimer();
 
       triggerDownload(blob, filename);
-      const actualMb = (blob.size / BYTES_PER_MB).toFixed(2);
-      setStatus(
-        `Downloaded ${filename} (${actualMb} MB, ${classifiedImages.length} images).`,
-        "success"
-      );
+      const actualZipMb = (blob.size / BYTES_PER_MB).toFixed(2);
+      setStatus(`Downloaded ${filename} (${actualZipMb} MB) in ${elapsed}`, "success");
     } catch (err) {
+      stopTimer();
       if (window.location.protocol === "file:") {
         setStatus("Serve this folder over HTTP (e.g. local server or GitHub Pages) to load sample images.", "error");
       } else {
         setStatus(err instanceof Error ? err.message : "Failed to generate ZIP archive.", "error");
       }
     } finally {
+      stopTimer();
       setBusy(false);
     }
   }
 
   form.addEventListener("submit", handleGenerate);
 
-  // Preload manifest quietly when served over HTTP so bounds stay accurate.
+  // Preload manifest quietly when served over HTTP so the catalog is warm on first submit.
   if (window.location.protocol !== "file:") {
     loadManifest().catch(() => {
       // Errors will be surfaced clearly if the user submits.
